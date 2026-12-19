@@ -1,57 +1,39 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#081522">
-  <title>Sprite Tracker Collection</title>
-  <meta name="description" content="View a shared Sprite Tracker collection.">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sprite Tracker — Shared Collection</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1623;--panel:#102131;--line:#263c4e;--text:#edf6ff;--muted:#a8c1d6;--cyan:#46c8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#113044 0,#0c1623 65%);min-height:100vh;color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}main{max-width:1200px;margin:0 auto;padding:22px 26px 36px}.hero{padding:26px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(120deg,#102b40,#10202f);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.22em;margin:0}h1{font-size:clamp(32px,5vw,56px);line-height:1.15;margin:6px 0}p{margin:0;color:var(--muted)}.status{border:1px solid #255450;border-radius:40px;background:#143d3b;color:#89edb4;padding:8px 14px;font-weight:700;white-space:nowrap}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.summary article{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:15px 18px}.summary span{display:block;text-transform:uppercase;color:var(--muted);font-weight:700;font-size:12px;letter-spacing:.1em}.summary strong{font-size:30px}.filters{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:13px;margin:15px 0}.filter-header,.actions,.chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.filter-header{justify-content:space-between}.filter-section label{font-size:12px;color:var(--muted);font-weight:700;display:block;margin:12px 0 6px}.chip,.filter-toggle{font:inherit;font-size:13px;font-weight:650;color:var(--text);background:#1a3043;border:1px solid #38536a;border-radius:9px;padding:7px 11px;cursor:pointer}.chip.active{background:var(--cyan);border-color:var(--cyan);color:#092333}.chip:hover,.filter-toggle:hover{border-color:var(--cyan)}.chip:focus-visible,.filter-toggle:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}#filterSummary{font-size:13px;color:var(--muted)}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(134px,1fr));gap:12px;margin-top:14px}.card{position:relative;overflow:hidden;min-width:0;border:1px solid #39576f;border-radius:13px;background:linear-gradient(#152e42,#11202f);padding:9px 8px 10px;text-align:center;min-height:164px}.card.rare{border-color:#3e8cd1}.card.epic{border-color:#a16ae9}.card.legendary{border-color:#ecab42}.card.mythic{border-color:#e4cf70}.card img,.fallback{width:100%;height:104px;object-fit:contain;display:block;margin:15px 0 5px}.fallback{display:grid;place-items:center;font-size:44px;color:#a8c1d6;background:#0e1c2a;border-radius:8px}.card.missing img{opacity:.45;filter:grayscale(.55)}.status-badge,.new-badge{position:absolute;top:7px;font-size:9px;font-weight:800;border-radius:5px;padding:2px 5px;letter-spacing:.04em}.status-badge{left:6px;background:#133e35;color:#a5f2c1}.status-badge.missing{background:#4d2830;color:#f5a9b2}.new-badge{right:6px;background:#3b2c68;color:#eadbff}.name{font-weight:750;overflow-wrap:anywhere;font-size:14px}.variant{color:var(--muted);font-size:12px}.notice{color:var(--muted);font-size:13px;margin:15px 0}.notice.error{color:#ffb2b9}.empty{grid-column:1/-1;padding:25px;color:var(--muted);text-align:center}a{color:var(--cyan)}footer{color:var(--muted);font-size:13px;text-align:center;margin-top:26px} [hidden]{display:none!important}@media(max-width:590px){main{padding:12px}.hero{padding:17px}.summary{gap:6px}.summary article{padding:10px}.summary strong{font-size:24px}#grid{grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:7px}.card img,.fallback{height:85px}.card{min-height:150px}.name{font-size:12px}}
+</style>
 </head>
 <body>
-  <main class="page-shell">
-    <section class="hero">
-      <div>
-        <p class="eyebrow">SPRITE TRACKER</p>
-        <h1>Shared Collection</h1>
-        <p class="subtitle">See which Sprite variants this Tracker has collected.</p>
-      </div>
-      <div class="status-pill" id="shareStatus">Reading collection…</div>
-    </section>
-
-    <section class="stats" aria-label="Collection summary">
-      <article class="stat-card">
-        <span class="stat-label">Owned</span>
-        <strong id="ownedCount">0</strong>
-      </article>
-      <article class="stat-card">
-        <span class="stat-label">Missing</span>
-        <strong id="missingCount">0</strong>
-      </article>
-      <article class="stat-card">
-        <span class="stat-label">Total</span>
-        <strong id="totalCount">0</strong>
-      </article>
-    </section>
-
-    <section class="toolbar">
-      <div class="segmented" role="group" aria-label="Collection filter">
-        <button class="filter-button active" data-filter="all" type="button">All</button>
-        <button class="filter-button" data-filter="owned" type="button">Owned</button>
-        <button class="filter-button" data-filter="missing" type="button">Missing</button>
-      </div>
-    </section>
-
-    <section>
-      <div id="message" class="message" hidden></div>
-      <div id="spriteGrid" class="sprite-grid" aria-live="polite"></div>
-    </section>
-
-    <footer>
-      <p>Shared from Sprite Tracker</p>
-    </footer>
-  </main>
-
-  <script src="app.js"></script>
+<main>
+<header class="hero"><div><p class="eyebrow">SPRITE TRACKER</p><h1>Shared Collection</h1><p>See which Sprite variants this Tracker has collected.</p></div><div class="status" id="count" aria-live="polite">Reading collection…</div></header>
+<section class="summary" aria-label="Collection summary"><article><span>Owned</span><strong id="ownedCount">0</strong></article><article><span>Missing</span><strong id="missingCount">0</strong></article><article><span>Total</span><strong id="totalCount">0</strong></article></section>
+<p id="notice" class="notice" role="status">Reading collection…</p>
+<section id="filterShell" class="filters" hidden>
+<div class="filter-header"><div id="statusFilters" class="chips" role="group" aria-label="Collection status"><button class="chip active" data-status="All" type="button">All</button><button class="chip" data-status="Owned" type="button">Owned</button><button class="chip" data-status="Missing" type="button">Missing</button><button class="chip" data-status="New" type="button">New</button></div><button id="filterToggle" class="filter-toggle" type="button" aria-expanded="false" aria-controls="filterPanel">Sprite &amp; variant filters</button></div>
+<div id="filterPanel" hidden><div class="filter-section"><label>Sprites</label><div class="chips" id="spriteFilters"></div></div><div class="filter-section"><label>Variants</label><div class="chips" id="variantFilters"></div></div></div>
+<p id="filterSummary" style="margin-top:8px">All Sprites</p>
+</section>
+<div id="grid" aria-label="Sprite collection"></div>
+<footer>Shared from Sprite Tracker <span aria-hidden="true">·</span> Unofficial fan-made companion</footer>
+</main>
+<script src="app.js"></script>
+<script>
+(function(){
+ function updateSummary(){
+   var match=document.getElementById('count').textContent.match(/^(\d+)\s*\/\s*(\d+)$/);
+   var owned=match?Number(match[1]):0,total=match?Number(match[2]):0;
+   document.getElementById('ownedCount').textContent=owned;
+   document.getElementById('missingCount').textContent=total-owned;
+   document.getElementById('totalCount').textContent=total;
+ }
+ updateSummary();window.addEventListener('hashchange',updateSummary);
+}());
+</script>
 </body>
 </html>
