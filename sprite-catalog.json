@@ -1,0 +1,4491 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "seasons": [
+    {
+      "id": "infinite",
+      "title": "Infinite Season 1"
+    },
+    {
+      "id": "treasure_hunters",
+      "title": "Treasure Hunters"
+    },
+    {
+      "id": "override",
+      "title": "Override"
+    },
+    {
+      "id": "runners",
+      "title": "Runners"
+    }
+  ],
+  "variants": [
+    {
+      "id": "halfpeeled_normal",
+      "name": "Halfpeeled",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_halfpeeled.png",
+      "new": false,
+      "familyId": "halfpeeled"
+    },
+    {
+      "id": "halfpeeled_fortune",
+      "name": "Halfpeeled",
+      "variant": "Fortune",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_halfpeeled_fortune.png",
+      "new": false,
+      "familyId": "halfpeeled"
+    },
+    {
+      "id": "halfpeeled_cursed",
+      "name": "Halfpeeled",
+      "variant": "Cursed",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_halfpeeled_cursed.png",
+      "new": false,
+      "familyId": "halfpeeled"
+    },
+    {
+      "id": "re_pete_normal",
+      "name": "Re-Pete",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_re_pete.png",
+      "new": false,
+      "familyId": "re_pete"
+    },
+    {
+      "id": "re_pete_fortune",
+      "name": "Re-Pete",
+      "variant": "Fortune",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_re_pete_fortune.png",
+      "new": false,
+      "familyId": "re_pete"
+    },
+    {
+      "id": "re_pete_cursed",
+      "name": "Re-Pete",
+      "variant": "Cursed",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_re_pete_cursed.png",
+      "new": false,
+      "familyId": "re_pete"
+    },
+    {
+      "id": "barry_ofish_normal",
+      "name": "Barry O'Fish",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_barry_ofish.png",
+      "new": false,
+      "familyId": "barry_ofish"
+    },
+    {
+      "id": "barry_ofish_fortune",
+      "name": "Barry O'Fish",
+      "variant": "Fortune",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_barry_ofish_fortune.png",
+      "new": false,
+      "familyId": "barry_ofish"
+    },
+    {
+      "id": "barry_ofish_cursed",
+      "name": "Barry O'Fish",
+      "variant": "Cursed",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_barry_ofish_cursed.png",
+      "new": false,
+      "familyId": "barry_ofish"
+    },
+    {
+      "id": "chester_normal",
+      "name": "Chester",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_chester.png",
+      "new": false,
+      "familyId": "chester"
+    },
+    {
+      "id": "chester_fortune",
+      "name": "Chester",
+      "variant": "Fortune",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_chester_fortune.png",
+      "new": false,
+      "familyId": "chester"
+    },
+    {
+      "id": "chester_cursed",
+      "name": "Chester",
+      "variant": "Cursed",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_chester_cursed.png",
+      "new": false,
+      "familyId": "chester"
+    },
+    {
+      "id": "exmarks_normal",
+      "name": "Exmarks",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_exmarks.png",
+      "new": false,
+      "familyId": "exmarks"
+    },
+    {
+      "id": "exmarks_fortune",
+      "name": "Exmarks",
+      "variant": "Fortune",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_exmarks_fortune.png",
+      "new": false,
+      "familyId": "exmarks"
+    },
+    {
+      "id": "exmarks_cursed",
+      "name": "Exmarks",
+      "variant": "Cursed",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_exmarks_cursed.png",
+      "new": false,
+      "familyId": "exmarks"
+    },
+    {
+      "id": "wayfinder_normal",
+      "name": "Wayfinder",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_wayfinder.png",
+      "new": false,
+      "familyId": "wayfinder"
+    },
+    {
+      "id": "wayfinder_fortune",
+      "name": "Wayfinder",
+      "variant": "Fortune",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_wayfinder_fortune.png",
+      "new": false,
+      "familyId": "wayfinder"
+    },
+    {
+      "id": "wayfinder_cursed",
+      "name": "Wayfinder",
+      "variant": "Cursed",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_wayfinder_cursed.png",
+      "new": false,
+      "familyId": "wayfinder"
+    },
+    {
+      "id": "kelper_normal",
+      "name": "Kelper",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_kelper.png",
+      "new": false,
+      "familyId": "kelper"
+    },
+    {
+      "id": "kelper_fortune",
+      "name": "Kelper",
+      "variant": "Fortune",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_kelper_fortune.png",
+      "new": false,
+      "familyId": "kelper"
+    },
+    {
+      "id": "sweet_dreams_normal",
+      "name": "Sweet Dreams",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_sweet_dreams.png",
+      "new": false,
+      "familyId": "sweet_dreams"
+    },
+    {
+      "id": "lil_squibbly_normal",
+      "name": "Lil' Squibbly",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_squibbly.png",
+      "new": false,
+      "familyId": "lil_squibbly"
+    },
+    {
+      "id": "lil_squibbly_fortune",
+      "name": "Lil' Squibbly",
+      "variant": "Fortune",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_squibbly_fortune.png",
+      "new": false,
+      "familyId": "lil_squibbly"
+    },
+    {
+      "id": "lil_squibbly_cursed",
+      "name": "Lil' Squibbly",
+      "variant": "Cursed",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_squibbly_cursed.png",
+      "new": false,
+      "familyId": "lil_squibbly"
+    },
+    {
+      "id": "lil_flacko_normal",
+      "name": "Lil' Flacko",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_flacko.png",
+      "new": false,
+      "familyId": "lil_flacko"
+    },
+    {
+      "id": "lil_flacko_fortune",
+      "name": "Lil' Flacko",
+      "variant": "Fortune",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_flacko_fortune.png",
+      "new": false,
+      "familyId": "lil_flacko"
+    },
+    {
+      "id": "lil_flacko_cursed",
+      "name": "Lil' Flacko",
+      "variant": "Cursed",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_flacko_cursed.png",
+      "new": false,
+      "familyId": "lil_flacko"
+    },
+    {
+      "id": "lil_uzi_vert_jr_normal",
+      "name": "Lil' Uzi Vert Jr.",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_uzi_vert_jr.png",
+      "new": false,
+      "familyId": "lil_uzi_vert_jr"
+    },
+    {
+      "id": "lil_uzi_vert_jr_fortune",
+      "name": "Lil' Uzi Vert Jr.",
+      "variant": "Fortune",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_uzi_vert_jr_fortune.png",
+      "new": false,
+      "familyId": "lil_uzi_vert_jr"
+    },
+    {
+      "id": "lil_uzi_vert_jr_cursed",
+      "name": "Lil' Uzi Vert Jr.",
+      "variant": "Cursed",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_uzi_vert_jr_cursed.png",
+      "new": false,
+      "familyId": "lil_uzi_vert_jr"
+    },
+    {
+      "id": "plundarrgh_normal",
+      "name": "Plundarrgh",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_plundarrgh.png",
+      "new": false,
+      "familyId": "plundarrgh"
+    },
+    {
+      "id": "plundarrgh_fortune",
+      "name": "Plundarrgh",
+      "variant": "Fortune",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_plundarrgh_fortune.png",
+      "new": false,
+      "familyId": "plundarrgh"
+    },
+    {
+      "id": "plundarrgh_cursed",
+      "name": "Plundarrgh",
+      "variant": "Cursed",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_plundarrgh_cursed.png",
+      "new": false,
+      "familyId": "plundarrgh"
+    },
+    {
+      "id": "transponder_snail_normal",
+      "name": "Transponder Snail",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_transponder_snail.png",
+      "new": false,
+      "familyId": "transponder_snail"
+    },
+    {
+      "id": "mini_miku_normal",
+      "name": "Mini Miku",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_mini_miku.png",
+      "new": false,
+      "familyId": "mini_miku"
+    },
+    {
+      "id": "mini_miku_fortune",
+      "name": "Mini Miku",
+      "variant": "Fortune",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_mini_miku_fortune.png",
+      "new": false,
+      "familyId": "mini_miku"
+    },
+    {
+      "id": "mini_miku_cursed",
+      "name": "Mini Miku",
+      "variant": "Cursed",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_mini_miku_cursed.png",
+      "new": false,
+      "familyId": "mini_miku"
+    },
+    {
+      "id": "mini_miku_gold",
+      "name": "Mini Miku",
+      "variant": "Gold",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_mini_miku_gold.png",
+      "new": false,
+      "familyId": "mini_miku"
+    },
+    {
+      "id": "squiplash_normal",
+      "name": "Squiplash",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_squiplash.png",
+      "new": false,
+      "familyId": "squiplash"
+    },
+    {
+      "id": "squiplash_fortune",
+      "name": "Squiplash",
+      "variant": "Fortune",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_squiplash_fortune.png",
+      "new": false,
+      "familyId": "squiplash"
+    },
+    {
+      "id": "squiplash_cursed",
+      "name": "Squiplash",
+      "variant": "Cursed",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_squiplash_cursed.png",
+      "new": false,
+      "familyId": "squiplash"
+    },
+    {
+      "id": "squiplash_gold",
+      "name": "Squiplash",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_squiplash_gold.png",
+      "new": false,
+      "familyId": "squiplash"
+    },
+    {
+      "id": "zee_normal",
+      "name": "Zee",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_zee.png",
+      "new": false,
+      "familyId": "zee"
+    },
+    {
+      "id": "kelper_cursed",
+      "name": "Kelper",
+      "variant": "Cursed",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_kelper_cursed.png",
+      "new": false,
+      "familyId": "kelper"
+    },
+    {
+      "id": "halfpeeled_gold",
+      "name": "Halfpeeled",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_halfpeeled_gold.png",
+      "new": false,
+      "familyId": "halfpeeled"
+    },
+    {
+      "id": "re_pete_gold",
+      "name": "Re-Pete",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_re_pete_gold.png",
+      "new": false,
+      "familyId": "re_pete"
+    },
+    {
+      "id": "barry_ofish_gold",
+      "name": "Barry O'Fish",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_barry_ofish_gold.png",
+      "new": false,
+      "familyId": "barry_ofish"
+    },
+    {
+      "id": "wayfinder_gold",
+      "name": "Wayfinder",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "treasure_hunters",
+      "image": "images/sprite_wayfinder_gold.png",
+      "new": false,
+      "familyId": "wayfinder"
+    },
+    {
+      "id": "chester_gold",
+      "name": "Chester",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_chester_gold.png",
+      "new": false,
+      "familyId": "chester"
+    },
+    {
+      "id": "kelper_gold",
+      "name": "Kelper",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_kelper_gold.png",
+      "new": false,
+      "familyId": "kelper"
+    },
+    {
+      "id": "exmarks_gold",
+      "name": "Exmarks",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_exmarks_gold.png",
+      "new": false,
+      "familyId": "exmarks"
+    },
+    {
+      "id": "lil_squibbly_gold",
+      "name": "Lil' Squibbly",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_squibbly_gold.png",
+      "new": false,
+      "familyId": "lil_squibbly"
+    },
+    {
+      "id": "lil_flacko_gold",
+      "name": "Lil' Flacko",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_flacko_gold.png",
+      "new": false,
+      "familyId": "lil_flacko"
+    },
+    {
+      "id": "lil_uzi_vert_jr_gold",
+      "name": "Lil' Uzi Vert Jr.",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_lil_uzi_vert_jr_gold.png",
+      "new": false,
+      "familyId": "lil_uzi_vert_jr"
+    },
+    {
+      "id": "plundarrgh_gold",
+      "name": "Plundarrgh",
+      "variant": "Gold",
+      "rarity": "Mythic",
+      "season": "treasure_hunters",
+      "image": "images/sprite_plundarrgh_gold.png",
+      "new": false,
+      "familyId": "plundarrgh"
+    },
+    {
+      "id": "sir_oscar_the_second_normal",
+      "name": "Sir Oscar the Second",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_sir_oscar_the_second.png",
+      "new": false,
+      "familyId": "sir_oscar_the_second"
+    },
+    {
+      "id": "sir_oscar_the_second_fortune",
+      "name": "Sir Oscar the Second",
+      "variant": "Fortune",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_sir_oscar_the_second_fortune.png",
+      "new": false,
+      "familyId": "sir_oscar_the_second"
+    },
+    {
+      "id": "sir_oscar_the_second_cursed",
+      "name": "Sir Oscar the Second",
+      "variant": "Cursed",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_sir_oscar_the_second_cursed.png",
+      "new": false,
+      "familyId": "sir_oscar_the_second"
+    },
+    {
+      "id": "sir_oscar_the_second_gold",
+      "name": "Sir Oscar the Second",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "treasure_hunters",
+      "image": "images/sprite_sir_oscar_the_second_gold.png",
+      "new": false,
+      "familyId": "sir_oscar_the_second"
+    },
+    {
+      "id": "air_normal",
+      "name": "Air",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_air.png",
+      "new": false,
+      "familyId": "air"
+    },
+    {
+      "id": "air_gold",
+      "name": "Air",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_air_gold.png",
+      "new": false,
+      "familyId": "air"
+    },
+    {
+      "id": "air_gummy",
+      "name": "Air",
+      "variant": "Gummy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_air_gummy.png",
+      "new": false,
+      "familyId": "air"
+    },
+    {
+      "id": "air_galaxy",
+      "name": "Air",
+      "variant": "Galaxy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_air_galaxy.png",
+      "new": false,
+      "familyId": "air"
+    },
+    {
+      "id": "air_holofoil",
+      "name": "Air",
+      "variant": "Holofoil",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_air_holofoil.png",
+      "new": false,
+      "familyId": "air"
+    },
+    {
+      "id": "aura_normal",
+      "name": "Aura",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_aura.png",
+      "new": false,
+      "familyId": "aura"
+    },
+    {
+      "id": "aura_gold",
+      "name": "Aura",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_aura_gold.png",
+      "new": false,
+      "familyId": "aura"
+    },
+    {
+      "id": "aura_gummy",
+      "name": "Aura",
+      "variant": "Gummy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_aura_gummy.png",
+      "new": false,
+      "familyId": "aura"
+    },
+    {
+      "id": "aura_galaxy",
+      "name": "Aura",
+      "variant": "Galaxy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_aura_galaxy.png",
+      "new": false,
+      "familyId": "aura"
+    },
+    {
+      "id": "aura_gem",
+      "name": "Aura",
+      "variant": "Gem",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_aura_gem.png",
+      "new": false,
+      "familyId": "aura"
+    },
+    {
+      "id": "batman_normal",
+      "name": "Batman",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_batman.png",
+      "new": false,
+      "familyId": "batman"
+    },
+    {
+      "id": "batman_gold",
+      "name": "Batman",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_batman_gold.png",
+      "new": false,
+      "familyId": "batman"
+    },
+    {
+      "id": "batman_gummy",
+      "name": "Batman",
+      "variant": "Gummy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_batman_gummy.png",
+      "new": false,
+      "familyId": "batman"
+    },
+    {
+      "id": "batman_galaxy",
+      "name": "Batman",
+      "variant": "Galaxy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_batman_galaxy.png",
+      "new": false,
+      "familyId": "batman"
+    },
+    {
+      "id": "batman_holofoil",
+      "name": "Batman",
+      "variant": "Holofoil",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_batman_holofoil.png",
+      "new": false,
+      "familyId": "batman"
+    },
+    {
+      "id": "batman_cube",
+      "name": "Batman",
+      "variant": "Cube",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_batman_cube.png",
+      "new": false,
+      "familyId": "batman"
+    },
+    {
+      "id": "boss_normal",
+      "name": "Boss",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_boss.png",
+      "new": false,
+      "familyId": "boss"
+    },
+    {
+      "id": "boss_gold",
+      "name": "Boss",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_boss_gold.png",
+      "new": false,
+      "familyId": "boss"
+    },
+    {
+      "id": "boss_gummy",
+      "name": "Boss",
+      "variant": "Gummy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_boss_gummy.png",
+      "new": false,
+      "familyId": "boss"
+    },
+    {
+      "id": "boss_galaxy",
+      "name": "Boss",
+      "variant": "Galaxy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_boss_galaxy.png",
+      "new": false,
+      "familyId": "boss"
+    },
+    {
+      "id": "boss_cube",
+      "name": "Boss",
+      "variant": "Cube",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_boss_cube.png",
+      "new": false,
+      "familyId": "boss"
+    },
+    {
+      "id": "burnt_peanut_normal",
+      "name": "Burnt Peanut",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_burnt_peanut.png",
+      "new": false,
+      "familyId": "burnt_peanut"
+    },
+    {
+      "id": "demon_normal",
+      "name": "Demon",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_demon.png",
+      "new": false,
+      "familyId": "demon"
+    },
+    {
+      "id": "demon_gold",
+      "name": "Demon",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_demon_gold.png",
+      "new": false,
+      "familyId": "demon"
+    },
+    {
+      "id": "demon_gummy",
+      "name": "Demon",
+      "variant": "Gummy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_demon_gummy.png",
+      "new": false,
+      "familyId": "demon"
+    },
+    {
+      "id": "demon_galaxy",
+      "name": "Demon",
+      "variant": "Galaxy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_demon_galaxy.png",
+      "new": false,
+      "familyId": "demon"
+    },
+    {
+      "id": "demon_gem",
+      "name": "Demon",
+      "variant": "Gem",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_demon_gem.png",
+      "new": false,
+      "familyId": "demon"
+    },
+    {
+      "id": "dream_normal",
+      "name": "Dream",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_dream.png",
+      "new": false,
+      "familyId": "dream"
+    },
+    {
+      "id": "dream_gold",
+      "name": "Dream",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_dream_gold.png",
+      "new": false,
+      "familyId": "dream"
+    },
+    {
+      "id": "dream_gummy",
+      "name": "Dream",
+      "variant": "Gummy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_dream_gummy.png",
+      "new": false,
+      "familyId": "dream"
+    },
+    {
+      "id": "dream_galaxy",
+      "name": "Dream",
+      "variant": "Galaxy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_dream_galaxy.png",
+      "new": false,
+      "familyId": "dream"
+    },
+    {
+      "id": "dream_cube",
+      "name": "Dream",
+      "variant": "Cube",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_dream_cube.png",
+      "new": false,
+      "familyId": "dream"
+    },
+    {
+      "id": "duck_normal",
+      "name": "Duck",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_duck.png",
+      "new": false,
+      "familyId": "duck"
+    },
+    {
+      "id": "duck_gold",
+      "name": "Duck",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_duck_gold.png",
+      "new": false,
+      "familyId": "duck"
+    },
+    {
+      "id": "duck_gummy",
+      "name": "Duck",
+      "variant": "Gummy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_duck_gummy.png",
+      "new": false,
+      "familyId": "duck"
+    },
+    {
+      "id": "duck_galaxy",
+      "name": "Duck",
+      "variant": "Galaxy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_duck_galaxy.png",
+      "new": false,
+      "familyId": "duck"
+    },
+    {
+      "id": "duck_gem",
+      "name": "Duck",
+      "variant": "Gem",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_duck_gem.png",
+      "new": false,
+      "familyId": "duck"
+    },
+    {
+      "id": "earth_normal",
+      "name": "Earth",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_earth.png",
+      "new": false,
+      "familyId": "earth"
+    },
+    {
+      "id": "earth_gold",
+      "name": "Earth",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_earth_gold.png",
+      "new": false,
+      "familyId": "earth"
+    },
+    {
+      "id": "earth_gummy",
+      "name": "Earth",
+      "variant": "Gummy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_earth_gummy.png",
+      "new": false,
+      "familyId": "earth"
+    },
+    {
+      "id": "earth_galaxy",
+      "name": "Earth",
+      "variant": "Galaxy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_earth_galaxy.png",
+      "new": false,
+      "familyId": "earth"
+    },
+    {
+      "id": "earth_gem",
+      "name": "Earth",
+      "variant": "Gem",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_earth_gem.png",
+      "new": false,
+      "familyId": "earth"
+    },
+    {
+      "id": "earth_quack",
+      "name": "Earth",
+      "variant": "Quack",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_earth_quack.png",
+      "new": false,
+      "familyId": "earth"
+    },
+    {
+      "id": "earth_cube",
+      "name": "Earth",
+      "variant": "Cube",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_earth_cube.png",
+      "new": false,
+      "familyId": "earth"
+    },
+    {
+      "id": "fire_normal",
+      "name": "Fire",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_fire.png",
+      "new": false,
+      "familyId": "fire"
+    },
+    {
+      "id": "fire_gold",
+      "name": "Fire",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_fire_gold.png",
+      "new": false,
+      "familyId": "fire"
+    },
+    {
+      "id": "fire_gummy",
+      "name": "Fire",
+      "variant": "Gummy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_fire_gummy.png",
+      "new": false,
+      "familyId": "fire"
+    },
+    {
+      "id": "fire_galaxy",
+      "name": "Fire",
+      "variant": "Galaxy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_fire_galaxy.png",
+      "new": false,
+      "familyId": "fire"
+    },
+    {
+      "id": "fire_holofoil",
+      "name": "Fire",
+      "variant": "Holofoil",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_fire_holofoil.png",
+      "new": false,
+      "familyId": "fire"
+    },
+    {
+      "id": "fire_quack",
+      "name": "Fire",
+      "variant": "Quack",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_fire_quack.png",
+      "new": false,
+      "familyId": "fire"
+    },
+    {
+      "id": "fire_cube",
+      "name": "Fire",
+      "variant": "Cube",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_fire_cube.png",
+      "new": false,
+      "familyId": "fire"
+    },
+    {
+      "id": "fishy_normal",
+      "name": "Fishy",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_fishy.png",
+      "new": false,
+      "familyId": "fishy"
+    },
+    {
+      "id": "fishy_gold",
+      "name": "Fishy",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_fishy_gold.png",
+      "new": false,
+      "familyId": "fishy"
+    },
+    {
+      "id": "fishy_gummy",
+      "name": "Fishy",
+      "variant": "Gummy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_fishy_gummy.png",
+      "new": false,
+      "familyId": "fishy"
+    },
+    {
+      "id": "fishy_galaxy",
+      "name": "Fishy",
+      "variant": "Galaxy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_fishy_galaxy.png",
+      "new": false,
+      "familyId": "fishy"
+    },
+    {
+      "id": "fishy_cube",
+      "name": "Fishy",
+      "variant": "Cube",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_fishy_cube.png",
+      "new": false,
+      "familyId": "fishy"
+    },
+    {
+      "id": "ghost_normal",
+      "name": "Ghost",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_ghost.png",
+      "new": false,
+      "familyId": "ghost"
+    },
+    {
+      "id": "ghost_gold",
+      "name": "Ghost",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_ghost_gold.png",
+      "new": false,
+      "familyId": "ghost"
+    },
+    {
+      "id": "ghost_gummy",
+      "name": "Ghost",
+      "variant": "Gummy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_ghost_gummy.png",
+      "new": false,
+      "familyId": "ghost"
+    },
+    {
+      "id": "ghost_galaxy",
+      "name": "Ghost",
+      "variant": "Galaxy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_ghost_galaxy.png",
+      "new": false,
+      "familyId": "ghost"
+    },
+    {
+      "id": "ghost_holofoil",
+      "name": "Ghost",
+      "variant": "Holofoil",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_ghost_holofoil.png",
+      "new": false,
+      "familyId": "ghost"
+    },
+    {
+      "id": "grim_normal",
+      "name": "Grim",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_grim.png",
+      "new": false,
+      "familyId": "grim"
+    },
+    {
+      "id": "grim_gold",
+      "name": "Grim",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_grim_gold.png",
+      "new": false,
+      "familyId": "grim"
+    },
+    {
+      "id": "grim_gummy",
+      "name": "Grim",
+      "variant": "Gummy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_grim_gummy.png",
+      "new": false,
+      "familyId": "grim"
+    },
+    {
+      "id": "grim_galaxy",
+      "name": "Grim",
+      "variant": "Galaxy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_grim_galaxy.png",
+      "new": false,
+      "familyId": "grim"
+    },
+    {
+      "id": "grim_holofoil",
+      "name": "Grim",
+      "variant": "Holofoil",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_grim_holofoil.png",
+      "new": false,
+      "familyId": "grim"
+    },
+    {
+      "id": "grim_gem",
+      "name": "Grim",
+      "variant": "Gem",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_grim_gem.png",
+      "new": false,
+      "familyId": "grim"
+    },
+    {
+      "id": "grim_cube",
+      "name": "Grim",
+      "variant": "Cube",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_grim_cube.png",
+      "new": false,
+      "familyId": "grim"
+    },
+    {
+      "id": "ironmouse_normal",
+      "name": "Ironmouse",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_ironmouse.png",
+      "new": false,
+      "familyId": "ironmouse"
+    },
+    {
+      "id": "john_wick_normal",
+      "name": "John Wick",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_john_wick.png",
+      "new": false,
+      "familyId": "john_wick"
+    },
+    {
+      "id": "king_normal",
+      "name": "King",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_king.png",
+      "new": false,
+      "familyId": "king"
+    },
+    {
+      "id": "king_gold",
+      "name": "King",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_king_gold.png",
+      "new": false,
+      "familyId": "king"
+    },
+    {
+      "id": "king_gummy",
+      "name": "King",
+      "variant": "Gummy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_king_gummy.png",
+      "new": false,
+      "familyId": "king"
+    },
+    {
+      "id": "king_galaxy",
+      "name": "King",
+      "variant": "Galaxy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_king_galaxy.png",
+      "new": false,
+      "familyId": "king"
+    },
+    {
+      "id": "king_holofoil",
+      "name": "King",
+      "variant": "Holofoil",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_king_holofoil.png",
+      "new": false,
+      "familyId": "king"
+    },
+    {
+      "id": "llama_normal",
+      "name": "Llama",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_llama.png",
+      "new": false,
+      "familyId": "llama"
+    },
+    {
+      "id": "llama_gold",
+      "name": "Llama",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_llama_gold.png",
+      "new": false,
+      "familyId": "llama"
+    },
+    {
+      "id": "llama_gummy",
+      "name": "Llama",
+      "variant": "Gummy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_llama_gummy.png",
+      "new": false,
+      "familyId": "llama"
+    },
+    {
+      "id": "llama_galaxy",
+      "name": "Llama",
+      "variant": "Galaxy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_llama_galaxy.png",
+      "new": false,
+      "familyId": "llama"
+    },
+    {
+      "id": "llama_gem",
+      "name": "Llama",
+      "variant": "Gem",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_llama_gem.png",
+      "new": false,
+      "familyId": "llama"
+    },
+    {
+      "id": "peely_normal",
+      "name": "Peely",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_peely.png",
+      "new": false,
+      "familyId": "peely"
+    },
+    {
+      "id": "peely_gold",
+      "name": "Peely",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_peely_gold.png",
+      "new": false,
+      "familyId": "peely"
+    },
+    {
+      "id": "peely_gummy",
+      "name": "Peely",
+      "variant": "Gummy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_peely_gummy.png",
+      "new": false,
+      "familyId": "peely"
+    },
+    {
+      "id": "peely_galaxy",
+      "name": "Peely",
+      "variant": "Galaxy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_peely_galaxy.png",
+      "new": false,
+      "familyId": "peely"
+    },
+    {
+      "id": "peely_holofoil",
+      "name": "Peely",
+      "variant": "Holofoil",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_peely_holofoil.png",
+      "new": false,
+      "familyId": "peely"
+    },
+    {
+      "id": "pollo_normal",
+      "name": "Pollo",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_pollo.png",
+      "new": false,
+      "familyId": "pollo"
+    },
+    {
+      "id": "punk_normal",
+      "name": "Punk",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_punk.png",
+      "new": false,
+      "familyId": "punk"
+    },
+    {
+      "id": "punk_gold",
+      "name": "Punk",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_punk_gold.png",
+      "new": false,
+      "familyId": "punk"
+    },
+    {
+      "id": "punk_gummy",
+      "name": "Punk",
+      "variant": "Gummy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_punk_gummy.png",
+      "new": false,
+      "familyId": "punk"
+    },
+    {
+      "id": "punk_galaxy",
+      "name": "Punk",
+      "variant": "Galaxy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_punk_galaxy.png",
+      "new": false,
+      "familyId": "punk"
+    },
+    {
+      "id": "punk_cube",
+      "name": "Punk",
+      "variant": "Cube",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_punk_cube.png",
+      "new": false,
+      "familyId": "punk"
+    },
+    {
+      "id": "seven_normal",
+      "name": "Seven",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_seven.png",
+      "new": false,
+      "familyId": "seven"
+    },
+    {
+      "id": "seven_gold",
+      "name": "Seven",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_seven_gold.png",
+      "new": false,
+      "familyId": "seven"
+    },
+    {
+      "id": "seven_gummy",
+      "name": "Seven",
+      "variant": "Gummy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_seven_gummy.png",
+      "new": false,
+      "familyId": "seven"
+    },
+    {
+      "id": "seven_galaxy",
+      "name": "Seven",
+      "variant": "Galaxy",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_seven_galaxy.png",
+      "new": false,
+      "familyId": "seven"
+    },
+    {
+      "id": "seven_holofoil",
+      "name": "Seven",
+      "variant": "Holofoil",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_seven_holofoil.png",
+      "new": false,
+      "familyId": "seven"
+    },
+    {
+      "id": "striker_normal",
+      "name": "Striker",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_striker.png",
+      "new": false,
+      "familyId": "striker"
+    },
+    {
+      "id": "striker_gold",
+      "name": "Striker",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_striker_gold.png",
+      "new": false,
+      "familyId": "striker"
+    },
+    {
+      "id": "striker_gummy",
+      "name": "Striker",
+      "variant": "Gummy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_striker_gummy.png",
+      "new": false,
+      "familyId": "striker"
+    },
+    {
+      "id": "striker_galaxy",
+      "name": "Striker",
+      "variant": "Galaxy",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_striker_galaxy.png",
+      "new": false,
+      "familyId": "striker"
+    },
+    {
+      "id": "striker_holofoil",
+      "name": "Striker",
+      "variant": "Holofoil",
+      "rarity": "Epic",
+      "season": "runners",
+      "image": "images/sprite_striker_holofoil.png",
+      "new": false,
+      "familyId": "striker"
+    },
+    {
+      "id": "vini_jr_normal",
+      "name": "Vini Jr.",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "runners",
+      "image": "images/sprite_vini_jr.png",
+      "new": false,
+      "familyId": "vini_jr"
+    },
+    {
+      "id": "water_normal",
+      "name": "Water",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_water.png",
+      "new": false,
+      "familyId": "water"
+    },
+    {
+      "id": "water_gold",
+      "name": "Water",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_water_gold.png",
+      "new": false,
+      "familyId": "water"
+    },
+    {
+      "id": "water_gummy",
+      "name": "Water",
+      "variant": "Gummy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_water_gummy.png",
+      "new": false,
+      "familyId": "water"
+    },
+    {
+      "id": "water_galaxy",
+      "name": "Water",
+      "variant": "Galaxy",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_water_galaxy.png",
+      "new": false,
+      "familyId": "water"
+    },
+    {
+      "id": "water_holofoil",
+      "name": "Water",
+      "variant": "Holofoil",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_water_holofoil.png",
+      "new": false,
+      "familyId": "water"
+    },
+    {
+      "id": "water_gem",
+      "name": "Water",
+      "variant": "Gem",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_water_gem.png",
+      "new": false,
+      "familyId": "water"
+    },
+    {
+      "id": "water_quack",
+      "name": "Water",
+      "variant": "Quack",
+      "rarity": "Rare",
+      "season": "runners",
+      "image": "images/sprite_water_quack.png",
+      "new": false,
+      "familyId": "water"
+    },
+    {
+      "id": "zero_point_normal",
+      "name": "Zero Point",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "runners",
+      "image": "images/sprite_zero_point.png",
+      "new": false,
+      "familyId": "zero_point"
+    },
+    {
+      "id": "zero_point_gold",
+      "name": "Zero Point",
+      "variant": "Gold",
+      "rarity": "Mythic",
+      "season": "runners",
+      "image": "images/sprite_zero_point_gold.png",
+      "new": false,
+      "familyId": "zero_point"
+    },
+    {
+      "id": "zero_point_gummy",
+      "name": "Zero Point",
+      "variant": "Gummy",
+      "rarity": "Mythic",
+      "season": "runners",
+      "image": "images/sprite_zero_point_gummy.png",
+      "new": false,
+      "familyId": "zero_point"
+    },
+    {
+      "id": "zero_point_galaxy",
+      "name": "Zero Point",
+      "variant": "Galaxy",
+      "rarity": "Mythic",
+      "season": "runners",
+      "image": "images/sprite_zero_point_galaxy.png",
+      "new": false,
+      "familyId": "zero_point"
+    },
+    {
+      "id": "zero_point_holofoil",
+      "name": "Zero Point",
+      "variant": "Holofoil",
+      "rarity": "Mythic",
+      "season": "runners",
+      "image": "images/sprite_zero_point_holofoil.png",
+      "new": false,
+      "familyId": "zero_point"
+    },
+    {
+      "id": "zero_point_gem",
+      "name": "Zero Point",
+      "variant": "Gem",
+      "rarity": "Mythic",
+      "season": "runners",
+      "image": "images/sprite_zero_point_gem.png",
+      "new": false,
+      "familyId": "zero_point"
+    },
+    {
+      "id": "zero_point_quack",
+      "name": "Zero Point",
+      "variant": "Quack",
+      "rarity": "Mythic",
+      "season": "runners",
+      "image": "images/sprite_zero_point_quack.png",
+      "new": false,
+      "familyId": "zero_point"
+    },
+    {
+      "id": "zero_point_cube",
+      "name": "Zero Point",
+      "variant": "Cube",
+      "rarity": "Mythic",
+      "season": "runners",
+      "image": "images/sprite_zero_point_cube.png",
+      "new": false,
+      "familyId": "zero_point"
+    },
+    {
+      "id": "bush_normal",
+      "name": "Bush",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_bush.png",
+      "new": false,
+      "familyId": "bush"
+    },
+    {
+      "id": "bush_gold",
+      "name": "Bush",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_bush_gold.png",
+      "new": false,
+      "familyId": "bush"
+    },
+    {
+      "id": "bush_cheat_master",
+      "name": "Bush",
+      "variant": "Cheat Master",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_bush_cheat_master.png",
+      "new": false,
+      "familyId": "bush"
+    },
+    {
+      "id": "bush_loot_hacker",
+      "name": "Bush",
+      "variant": "Loot Hacker",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_bush_loot_hacker.png",
+      "new": false,
+      "familyId": "bush"
+    },
+    {
+      "id": "bush_bounty_hunter",
+      "name": "Bush",
+      "variant": "Bounty Hunter",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_bush_bounty_hunter.png",
+      "new": false,
+      "familyId": "bush"
+    },
+    {
+      "id": "bush_trick_or_treat",
+      "name": "Bush",
+      "variant": "Trick or Treat",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_bush_trick_or_treat.png",
+      "new": false,
+      "familyId": "bush"
+    },
+    {
+      "id": "bush_quack",
+      "name": "Bush",
+      "variant": "Quack",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_bush_quack.png",
+      "new": false,
+      "familyId": "bush"
+    },
+    {
+      "id": "adventure_normal",
+      "name": "Adventure",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_adventure.png",
+      "new": false,
+      "familyId": "adventure"
+    },
+    {
+      "id": "adventure_gold",
+      "name": "Adventure",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_adventure_gold.png",
+      "new": false,
+      "familyId": "adventure"
+    },
+    {
+      "id": "adventure_cheat_master",
+      "name": "Adventure",
+      "variant": "Cheat Master",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_adventure_cheat_master.png",
+      "new": false,
+      "familyId": "adventure"
+    },
+    {
+      "id": "adventure_loot_hacker",
+      "name": "Adventure",
+      "variant": "Loot Hacker",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_adventure_loot_hacker.png",
+      "new": false,
+      "familyId": "adventure"
+    },
+    {
+      "id": "adventure_bounty_hunter",
+      "name": "Adventure",
+      "variant": "Bounty Hunter",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_adventure_bounty_hunter.png",
+      "new": false,
+      "familyId": "adventure"
+    },
+    {
+      "id": "adventure_trick_or_treat",
+      "name": "Adventure",
+      "variant": "Trick or Treat",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_adventure_trick_or_treat.png",
+      "new": false,
+      "familyId": "adventure"
+    },
+    {
+      "id": "adventure_quack",
+      "name": "Adventure",
+      "variant": "Quack",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_adventure_quack.png",
+      "new": false,
+      "familyId": "adventure"
+    },
+    {
+      "id": "jonesy_normal",
+      "name": "Jonesy",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_jonesy.png",
+      "new": false,
+      "familyId": "jonesy"
+    },
+    {
+      "id": "jonesy_gold",
+      "name": "Jonesy",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_jonesy_gold.png",
+      "new": false,
+      "familyId": "jonesy"
+    },
+    {
+      "id": "jonesy_cheat_master",
+      "name": "Jonesy",
+      "variant": "Cheat Master",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_jonesy_cheat_master.png",
+      "new": false,
+      "familyId": "jonesy"
+    },
+    {
+      "id": "jonesy_loot_hacker",
+      "name": "Jonesy",
+      "variant": "Loot Hacker",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_jonesy_loot_hacker.png",
+      "new": false,
+      "familyId": "jonesy"
+    },
+    {
+      "id": "jonesy_bounty_hunter",
+      "name": "Jonesy",
+      "variant": "Bounty Hunter",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_jonesy_bounty_hunter.png",
+      "new": false,
+      "familyId": "jonesy"
+    },
+    {
+      "id": "jonesy_trick_or_treat",
+      "name": "Jonesy",
+      "variant": "Trick or Treat",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_jonesy_trick_or_treat.png",
+      "new": false,
+      "familyId": "jonesy"
+    },
+    {
+      "id": "jonesy_quack",
+      "name": "Jonesy",
+      "variant": "Quack",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_jonesy_quack.png",
+      "new": false,
+      "familyId": "jonesy"
+    },
+    {
+      "id": "8_bit_normal",
+      "name": "8-Bit",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_8_bit.png",
+      "new": false,
+      "familyId": "8_bit"
+    },
+    {
+      "id": "8_bit_gold",
+      "name": "8-Bit",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_8_bit_gold.png",
+      "new": false,
+      "familyId": "8_bit"
+    },
+    {
+      "id": "8_bit_cheat_master",
+      "name": "8-Bit",
+      "variant": "Cheat Master",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_8_bit_cheat_master.png",
+      "new": false,
+      "familyId": "8_bit"
+    },
+    {
+      "id": "8_bit_loot_hacker",
+      "name": "8-Bit",
+      "variant": "Loot Hacker",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_8_bit_loot_hacker.png",
+      "new": false,
+      "familyId": "8_bit"
+    },
+    {
+      "id": "8_bit_bounty_hunter",
+      "name": "8-Bit",
+      "variant": "Bounty Hunter",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_8_bit_bounty_hunter.png",
+      "new": false,
+      "familyId": "8_bit"
+    },
+    {
+      "id": "8_bit_trick_or_treat",
+      "name": "8-Bit",
+      "variant": "Trick or Treat",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_8_bit_trick_or_treat.png",
+      "new": false,
+      "familyId": "8_bit"
+    },
+    {
+      "id": "shadow_normal",
+      "name": "Shadow",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_shadow.png",
+      "new": false,
+      "familyId": "shadow"
+    },
+    {
+      "id": "shadow_gold",
+      "name": "Shadow",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_shadow_gold.png",
+      "new": false,
+      "familyId": "shadow"
+    },
+    {
+      "id": "shadow_cheat_master",
+      "name": "Shadow",
+      "variant": "Cheat Master",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_shadow_cheat_master.png",
+      "new": false,
+      "familyId": "shadow"
+    },
+    {
+      "id": "shadow_loot_hacker",
+      "name": "Shadow",
+      "variant": "Loot Hacker",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_shadow_loot_hacker.png",
+      "new": false,
+      "familyId": "shadow"
+    },
+    {
+      "id": "shadow_bounty_hunter",
+      "name": "Shadow",
+      "variant": "Bounty Hunter",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_shadow_bounty_hunter.png",
+      "new": false,
+      "familyId": "shadow"
+    },
+    {
+      "id": "shadow_trick_or_treat",
+      "name": "Shadow",
+      "variant": "Trick or Treat",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_shadow_trick_or_treat.png",
+      "new": false,
+      "familyId": "shadow"
+    },
+    {
+      "id": "tails_normal",
+      "name": "Tails",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_tails.png",
+      "new": false,
+      "familyId": "tails"
+    },
+    {
+      "id": "tails_gold",
+      "name": "Tails",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_tails_gold.png",
+      "new": false,
+      "familyId": "tails"
+    },
+    {
+      "id": "tails_cheat_master",
+      "name": "Tails",
+      "variant": "Cheat Master",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_tails_cheat_master.png",
+      "new": false,
+      "familyId": "tails"
+    },
+    {
+      "id": "tails_loot_hacker",
+      "name": "Tails",
+      "variant": "Loot Hacker",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_tails_loot_hacker.png",
+      "new": false,
+      "familyId": "tails"
+    },
+    {
+      "id": "tails_bounty_hunter",
+      "name": "Tails",
+      "variant": "Bounty Hunter",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_tails_bounty_hunter.png",
+      "new": false,
+      "familyId": "tails"
+    },
+    {
+      "id": "tails_trick_or_treat",
+      "name": "Tails",
+      "variant": "Trick or Treat",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_tails_trick_or_treat.png",
+      "new": false,
+      "familyId": "tails"
+    },
+    {
+      "id": "killswitch_normal",
+      "name": "Killswitch",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_killswitch.png",
+      "new": false,
+      "familyId": "killswitch"
+    },
+    {
+      "id": "killswitch_gold",
+      "name": "Killswitch",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_killswitch_gold.png",
+      "new": false,
+      "familyId": "killswitch"
+    },
+    {
+      "id": "killswitch_cheat_master",
+      "name": "Killswitch",
+      "variant": "Cheat Master",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_killswitch_cheat_master.png",
+      "new": false,
+      "familyId": "killswitch"
+    },
+    {
+      "id": "killswitch_loot_hacker",
+      "name": "Killswitch",
+      "variant": "Loot Hacker",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_killswitch_loot_hacker.png",
+      "new": false,
+      "familyId": "killswitch"
+    },
+    {
+      "id": "killswitch_bounty_hunter",
+      "name": "Killswitch",
+      "variant": "Bounty Hunter",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_killswitch_bounty_hunter.png",
+      "new": false,
+      "familyId": "killswitch"
+    },
+    {
+      "id": "killswitch_trick_or_treat",
+      "name": "Killswitch",
+      "variant": "Trick or Treat",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_killswitch_trick_or_treat.png",
+      "new": false,
+      "familyId": "killswitch"
+    },
+    {
+      "id": "sonic_normal",
+      "name": "Sonic",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_sonic.png",
+      "new": false,
+      "familyId": "sonic"
+    },
+    {
+      "id": "sonic_gold",
+      "name": "Sonic",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_sonic_gold.png",
+      "new": false,
+      "familyId": "sonic"
+    },
+    {
+      "id": "sonic_cheat_master",
+      "name": "Sonic",
+      "variant": "Cheat Master",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_sonic_cheat_master.png",
+      "new": false,
+      "familyId": "sonic"
+    },
+    {
+      "id": "sonic_loot_hacker",
+      "name": "Sonic",
+      "variant": "Loot Hacker",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_sonic_loot_hacker.png",
+      "new": false,
+      "familyId": "sonic"
+    },
+    {
+      "id": "sonic_bounty_hunter",
+      "name": "Sonic",
+      "variant": "Bounty Hunter",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_sonic_bounty_hunter.png",
+      "new": false,
+      "familyId": "sonic"
+    },
+    {
+      "id": "sonic_trick_or_treat",
+      "name": "Sonic",
+      "variant": "Trick or Treat",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_sonic_trick_or_treat.png",
+      "new": false,
+      "familyId": "sonic"
+    },
+    {
+      "id": "jackrabbit_normal",
+      "name": "Jackrabbit",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_jackrabbit.png",
+      "new": false,
+      "familyId": "jackrabbit"
+    },
+    {
+      "id": "jackrabbit_gold",
+      "name": "Jackrabbit",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_jackrabbit_gold.png",
+      "new": false,
+      "familyId": "jackrabbit"
+    },
+    {
+      "id": "jackrabbit_cheat_master",
+      "name": "Jackrabbit",
+      "variant": "Cheat Master",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_jackrabbit_cheat_master.png",
+      "new": false,
+      "familyId": "jackrabbit"
+    },
+    {
+      "id": "jackrabbit_loot_hacker",
+      "name": "Jackrabbit",
+      "variant": "Loot Hacker",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_jackrabbit_loot_hacker.png",
+      "new": false,
+      "familyId": "jackrabbit"
+    },
+    {
+      "id": "jackrabbit_bounty_hunter",
+      "name": "Jackrabbit",
+      "variant": "Bounty Hunter",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_jackrabbit_bounty_hunter.png",
+      "new": false,
+      "familyId": "jackrabbit"
+    },
+    {
+      "id": "jackrabbit_trick_or_treat",
+      "name": "Jackrabbit",
+      "variant": "Trick or Treat",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_jackrabbit_trick_or_treat.png",
+      "new": false,
+      "familyId": "jackrabbit"
+    },
+    {
+      "id": "klombo_normal",
+      "name": "Klombo",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_klombo.png",
+      "new": false,
+      "familyId": "klombo"
+    },
+    {
+      "id": "klombo_gold",
+      "name": "Klombo",
+      "variant": "Gold",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_klombo_gold.png",
+      "new": false,
+      "familyId": "klombo"
+    },
+    {
+      "id": "klombo_cheat_master",
+      "name": "Klombo",
+      "variant": "Cheat Master",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_klombo_cheat_master.png",
+      "new": false,
+      "familyId": "klombo"
+    },
+    {
+      "id": "klombo_loot_hacker",
+      "name": "Klombo",
+      "variant": "Loot Hacker",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_klombo_loot_hacker.png",
+      "new": false,
+      "familyId": "klombo"
+    },
+    {
+      "id": "klombo_bounty_hunter",
+      "name": "Klombo",
+      "variant": "Bounty Hunter",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_klombo_bounty_hunter.png",
+      "new": false,
+      "familyId": "klombo"
+    },
+    {
+      "id": "klombo_trick_or_treat",
+      "name": "Klombo",
+      "variant": "Trick or Treat",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_klombo_trick_or_treat.png",
+      "new": false,
+      "familyId": "klombo"
+    },
+    {
+      "id": "klombo_quack",
+      "name": "Klombo",
+      "variant": "Quack",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_klombo_quack.png",
+      "new": false,
+      "familyId": "klombo"
+    },
+    {
+      "id": "crown_normal",
+      "name": "Crown",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_crown.png",
+      "new": false,
+      "familyId": "crown"
+    },
+    {
+      "id": "crown_gold",
+      "name": "Crown",
+      "variant": "Gold",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_crown_gold.png",
+      "new": false,
+      "familyId": "crown"
+    },
+    {
+      "id": "crown_cheat_master",
+      "name": "Crown",
+      "variant": "Cheat Master",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_crown_cheat_master.png",
+      "new": false,
+      "familyId": "crown"
+    },
+    {
+      "id": "crown_loot_hacker",
+      "name": "Crown",
+      "variant": "Loot Hacker",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_crown_loot_hacker.png",
+      "new": false,
+      "familyId": "crown"
+    },
+    {
+      "id": "crown_bounty_hunter",
+      "name": "Crown",
+      "variant": "Bounty Hunter",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_crown_bounty_hunter.png",
+      "new": false,
+      "familyId": "crown"
+    },
+    {
+      "id": "crown_trick_or_treat",
+      "name": "Crown",
+      "variant": "Trick or Treat",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_crown_trick_or_treat.png",
+      "new": false,
+      "familyId": "crown"
+    },
+    {
+      "id": "storm_scout_normal",
+      "name": "Storm Scout",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_storm_scout.png",
+      "new": false,
+      "familyId": "storm_scout"
+    },
+    {
+      "id": "storm_scout_gold",
+      "name": "Storm Scout",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_storm_scout_gold.png",
+      "new": false,
+      "familyId": "storm_scout"
+    },
+    {
+      "id": "storm_scout_cheat_master",
+      "name": "Storm Scout",
+      "variant": "Cheat Master",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_storm_scout_cheat_master.png",
+      "new": false,
+      "familyId": "storm_scout"
+    },
+    {
+      "id": "storm_scout_loot_hacker",
+      "name": "Storm Scout",
+      "variant": "Loot Hacker",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_storm_scout_loot_hacker.png",
+      "new": false,
+      "familyId": "storm_scout"
+    },
+    {
+      "id": "storm_scout_bounty_hunter",
+      "name": "Storm Scout",
+      "variant": "Bounty Hunter",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_storm_scout_bounty_hunter.png",
+      "new": false,
+      "familyId": "storm_scout"
+    },
+    {
+      "id": "storm_scout_trick_or_treat",
+      "name": "Storm Scout",
+      "variant": "Trick or Treat",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_storm_scout_trick_or_treat.png",
+      "new": false,
+      "familyId": "storm_scout"
+    },
+    {
+      "id": "x_ray_normal",
+      "name": "X-Ray",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_x_ray.png",
+      "new": false,
+      "familyId": "x_ray"
+    },
+    {
+      "id": "x_ray_gold",
+      "name": "X-Ray",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_x_ray_gold.png",
+      "new": false,
+      "familyId": "x_ray"
+    },
+    {
+      "id": "x_ray_cheat_master",
+      "name": "X-Ray",
+      "variant": "Cheat Master",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_x_ray_cheat_master.png",
+      "new": false,
+      "familyId": "x_ray"
+    },
+    {
+      "id": "x_ray_loot_hacker",
+      "name": "X-Ray",
+      "variant": "Loot Hacker",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_x_ray_loot_hacker.png",
+      "new": false,
+      "familyId": "x_ray"
+    },
+    {
+      "id": "x_ray_bounty_hunter",
+      "name": "X-Ray",
+      "variant": "Bounty Hunter",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_x_ray_bounty_hunter.png",
+      "new": false,
+      "familyId": "x_ray"
+    },
+    {
+      "id": "x_ray_trick_or_treat",
+      "name": "X-Ray",
+      "variant": "Trick or Treat",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_x_ray_trick_or_treat.png",
+      "new": false,
+      "familyId": "x_ray"
+    },
+    {
+      "id": "onigiri_normal",
+      "name": "Onigiri",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_onigiri.png",
+      "new": false,
+      "familyId": "onigiri"
+    },
+    {
+      "id": "onigiri_gold",
+      "name": "Onigiri",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_onigiri_gold.png",
+      "new": false,
+      "familyId": "onigiri"
+    },
+    {
+      "id": "onigiri_cheat_master",
+      "name": "Onigiri",
+      "variant": "Cheat Master",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_onigiri_cheat_master.png",
+      "new": false,
+      "familyId": "onigiri"
+    },
+    {
+      "id": "onigiri_loot_hacker",
+      "name": "Onigiri",
+      "variant": "Loot Hacker",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_onigiri_loot_hacker.png",
+      "new": false,
+      "familyId": "onigiri"
+    },
+    {
+      "id": "onigiri_bounty_hunter",
+      "name": "Onigiri",
+      "variant": "Bounty Hunter",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_onigiri_bounty_hunter.png",
+      "new": false,
+      "familyId": "onigiri"
+    },
+    {
+      "id": "onigiri_trick_or_treat",
+      "name": "Onigiri",
+      "variant": "Trick or Treat",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_onigiri_trick_or_treat.png",
+      "new": false,
+      "familyId": "onigiri"
+    },
+    {
+      "id": "overshield_normal",
+      "name": "Overshield",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_overshield.png",
+      "new": false,
+      "familyId": "overshield"
+    },
+    {
+      "id": "overshield_gold",
+      "name": "Overshield",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_overshield_gold.png",
+      "new": false,
+      "familyId": "overshield"
+    },
+    {
+      "id": "overshield_cheat_master",
+      "name": "Overshield",
+      "variant": "Cheat Master",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_overshield_cheat_master.png",
+      "new": false,
+      "familyId": "overshield"
+    },
+    {
+      "id": "overshield_loot_hacker",
+      "name": "Overshield",
+      "variant": "Loot Hacker",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_overshield_loot_hacker.png",
+      "new": false,
+      "familyId": "overshield"
+    },
+    {
+      "id": "overshield_bounty_hunter",
+      "name": "Overshield",
+      "variant": "Bounty Hunter",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_overshield_bounty_hunter.png",
+      "new": false,
+      "familyId": "overshield"
+    },
+    {
+      "id": "overshield_trick_or_treat",
+      "name": "Overshield",
+      "variant": "Trick or Treat",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_overshield_trick_or_treat.png",
+      "new": false,
+      "familyId": "overshield"
+    },
+    {
+      "id": "mega_man_normal",
+      "name": "Mega Man",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_mega_man.png",
+      "new": false,
+      "familyId": "mega_man"
+    },
+    {
+      "id": "blinky_normal",
+      "name": "Blinky",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_blinky.png",
+      "new": false,
+      "familyId": "blinky"
+    },
+    {
+      "id": "blinky_gold",
+      "name": "Blinky",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_blinky_gold.png",
+      "new": false,
+      "familyId": "blinky"
+    },
+    {
+      "id": "blinky_cheat_master",
+      "name": "Blinky",
+      "variant": "Cheat Master",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_blinky_cheat_master.png",
+      "new": false,
+      "familyId": "blinky"
+    },
+    {
+      "id": "blinky_loot_hacker",
+      "name": "Blinky",
+      "variant": "Loot Hacker",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_blinky_loot_hacker.png",
+      "new": false,
+      "familyId": "blinky"
+    },
+    {
+      "id": "blinky_bounty_hunter",
+      "name": "Blinky",
+      "variant": "Bounty Hunter",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_blinky_bounty_hunter.png",
+      "new": false,
+      "familyId": "blinky"
+    },
+    {
+      "id": "blinky_trick_or_treat",
+      "name": "Blinky",
+      "variant": "Trick or Treat",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_blinky_trick_or_treat.png",
+      "new": false,
+      "familyId": "blinky"
+    },
+    {
+      "id": "crash_bandicoot_normal",
+      "name": "Crash Bandicoot",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_crash_bandicoot.png",
+      "new": false,
+      "familyId": "crash_bandicoot"
+    },
+    {
+      "id": "crash_bandicoot_gold",
+      "name": "Crash Bandicoot",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_crash_bandicoot_gold.png",
+      "new": false,
+      "familyId": "crash_bandicoot"
+    },
+    {
+      "id": "crash_bandicoot_cheat_master",
+      "name": "Crash Bandicoot",
+      "variant": "Cheat Master",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_crash_bandicoot_cheat_master.png",
+      "new": false,
+      "familyId": "crash_bandicoot"
+    },
+    {
+      "id": "crash_bandicoot_loot_hacker",
+      "name": "Crash Bandicoot",
+      "variant": "Loot Hacker",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_crash_bandicoot_loot_hacker.png",
+      "new": false,
+      "familyId": "crash_bandicoot"
+    },
+    {
+      "id": "crash_bandicoot_bounty_hunter",
+      "name": "Crash Bandicoot",
+      "variant": "Bounty Hunter",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_crash_bandicoot_bounty_hunter.png",
+      "new": false,
+      "familyId": "crash_bandicoot"
+    },
+    {
+      "id": "crash_bandicoot_trick_or_treat",
+      "name": "Crash Bandicoot",
+      "variant": "Trick or Treat",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_crash_bandicoot_trick_or_treat.png",
+      "new": false,
+      "familyId": "crash_bandicoot"
+    },
+    {
+      "id": "pond_normal",
+      "name": "Pond",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_pond.png",
+      "new": false,
+      "familyId": "pond"
+    },
+    {
+      "id": "pond_gold",
+      "name": "Pond",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_pond_gold.png",
+      "new": false,
+      "familyId": "pond"
+    },
+    {
+      "id": "pond_cheat_master",
+      "name": "Pond",
+      "variant": "Cheat Master",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_pond_cheat_master.png",
+      "new": false,
+      "familyId": "pond"
+    },
+    {
+      "id": "pond_loot_hacker",
+      "name": "Pond",
+      "variant": "Loot Hacker",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_pond_loot_hacker.png",
+      "new": false,
+      "familyId": "pond"
+    },
+    {
+      "id": "pond_bounty_hunter",
+      "name": "Pond",
+      "variant": "Bounty Hunter",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_pond_bounty_hunter.png",
+      "new": false,
+      "familyId": "pond"
+    },
+    {
+      "id": "pond_trick_or_treat",
+      "name": "Pond",
+      "variant": "Trick or Treat",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_pond_trick_or_treat.png",
+      "new": false,
+      "familyId": "pond"
+    },
+    {
+      "id": "morgana_normal",
+      "name": "Morgana",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_morgana.png",
+      "new": false,
+      "familyId": "morgana"
+    },
+    {
+      "id": "morgana_gold",
+      "name": "Morgana",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_morgana_gold.png",
+      "new": false,
+      "familyId": "morgana"
+    },
+    {
+      "id": "morgana_cheat_master",
+      "name": "Morgana",
+      "variant": "Cheat Master",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_morgana_cheat_master.png",
+      "new": false,
+      "familyId": "morgana"
+    },
+    {
+      "id": "morgana_loot_hacker",
+      "name": "Morgana",
+      "variant": "Loot Hacker",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_morgana_loot_hacker.png",
+      "new": false,
+      "familyId": "morgana"
+    },
+    {
+      "id": "morgana_bounty_hunter",
+      "name": "Morgana",
+      "variant": "Bounty Hunter",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_morgana_bounty_hunter.png",
+      "new": false,
+      "familyId": "morgana"
+    },
+    {
+      "id": "morgana_trick_or_treat",
+      "name": "Morgana",
+      "variant": "Trick or Treat",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_morgana_trick_or_treat.png",
+      "new": false,
+      "familyId": "morgana"
+    },
+    {
+      "id": "birthday_normal",
+      "name": "Birthday",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_birthday.png",
+      "new": false,
+      "familyId": "birthday"
+    },
+    {
+      "id": "birthday_gold",
+      "name": "Birthday",
+      "variant": "Gold",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_birthday_gold.png",
+      "new": false,
+      "familyId": "birthday"
+    },
+    {
+      "id": "birthday_cheat_master",
+      "name": "Birthday",
+      "variant": "Cheat Master",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_birthday_cheat_master.png",
+      "new": false,
+      "familyId": "birthday"
+    },
+    {
+      "id": "birthday_loot_hacker",
+      "name": "Birthday",
+      "variant": "Loot Hacker",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_birthday_loot_hacker.png",
+      "new": false,
+      "familyId": "birthday"
+    },
+    {
+      "id": "birthday_bounty_hunter",
+      "name": "Birthday",
+      "variant": "Bounty Hunter",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_birthday_bounty_hunter.png",
+      "new": false,
+      "familyId": "birthday"
+    },
+    {
+      "id": "birthday_trick_or_treat",
+      "name": "Birthday",
+      "variant": "Trick or Treat",
+      "rarity": "Rare",
+      "season": "override",
+      "image": "images/sprite_birthday_trick_or_treat.png",
+      "new": false,
+      "familyId": "birthday"
+    },
+    {
+      "id": "spooky_dash_normal",
+      "name": "Spooky Dash",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_spooky_dash.png",
+      "new": false,
+      "familyId": "spooky_dash"
+    },
+    {
+      "id": "spooky_dash_gold",
+      "name": "Spooky Dash",
+      "variant": "Gold",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_spooky_dash_gold.png",
+      "new": false,
+      "familyId": "spooky_dash"
+    },
+    {
+      "id": "spooky_dash_cheat_master",
+      "name": "Spooky Dash",
+      "variant": "Cheat Master",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_spooky_dash_cheat_master.png",
+      "new": false,
+      "familyId": "spooky_dash"
+    },
+    {
+      "id": "spooky_dash_loot_hacker",
+      "name": "Spooky Dash",
+      "variant": "Loot Hacker",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_spooky_dash_loot_hacker.png",
+      "new": false,
+      "familyId": "spooky_dash"
+    },
+    {
+      "id": "spooky_dash_bounty_hunter",
+      "name": "Spooky Dash",
+      "variant": "Bounty Hunter",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_spooky_dash_bounty_hunter.png",
+      "new": false,
+      "familyId": "spooky_dash"
+    },
+    {
+      "id": "spooky_dash_trick_or_treat",
+      "name": "Spooky Dash",
+      "variant": "Trick or Treat",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_spooky_dash_trick_or_treat.png",
+      "new": false,
+      "familyId": "spooky_dash"
+    },
+    {
+      "id": "spooky_dash_quack",
+      "name": "Spooky Dash",
+      "variant": "Quack",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_spooky_dash_quack.png",
+      "new": false,
+      "familyId": "spooky_dash"
+    },
+    {
+      "id": "vampire_normal",
+      "name": "Vampire",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_vampire.png",
+      "new": false,
+      "familyId": "vampire"
+    },
+    {
+      "id": "vampire_gold",
+      "name": "Vampire",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_vampire_gold.png",
+      "new": false,
+      "familyId": "vampire"
+    },
+    {
+      "id": "vampire_cheat_master",
+      "name": "Vampire",
+      "variant": "Cheat Master",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_vampire_cheat_master.png",
+      "new": false,
+      "familyId": "vampire"
+    },
+    {
+      "id": "vampire_loot_hacker",
+      "name": "Vampire",
+      "variant": "Loot Hacker",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_vampire_loot_hacker.png",
+      "new": false,
+      "familyId": "vampire"
+    },
+    {
+      "id": "vampire_bounty_hunter",
+      "name": "Vampire",
+      "variant": "Bounty Hunter",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_vampire_bounty_hunter.png",
+      "new": false,
+      "familyId": "vampire"
+    },
+    {
+      "id": "vampire_trick_or_treat",
+      "name": "Vampire",
+      "variant": "Trick or Treat",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_vampire_trick_or_treat.png",
+      "new": false,
+      "familyId": "vampire"
+    },
+    {
+      "id": "the_deer_normal",
+      "name": "The Deer",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_the_deer.png",
+      "new": false,
+      "familyId": "the_deer"
+    },
+    {
+      "id": "the_deer_gold",
+      "name": "The Deer",
+      "variant": "Gold",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_the_deer_gold.png",
+      "new": false,
+      "familyId": "the_deer"
+    },
+    {
+      "id": "the_deer_cheat_master",
+      "name": "The Deer",
+      "variant": "Cheat Master",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_the_deer_cheat_master.png",
+      "new": false,
+      "familyId": "the_deer"
+    },
+    {
+      "id": "the_deer_loot_hacker",
+      "name": "The Deer",
+      "variant": "Loot Hacker",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_the_deer_loot_hacker.png",
+      "new": false,
+      "familyId": "the_deer"
+    },
+    {
+      "id": "the_deer_bounty_hunter",
+      "name": "The Deer",
+      "variant": "Bounty Hunter",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_the_deer_bounty_hunter.png",
+      "new": false,
+      "familyId": "the_deer"
+    },
+    {
+      "id": "the_deer_trick_or_treat",
+      "name": "The Deer",
+      "variant": "Trick or Treat",
+      "rarity": "Legendary",
+      "season": "override",
+      "image": "images/sprite_the_deer_trick_or_treat.png",
+      "new": false,
+      "familyId": "the_deer"
+    },
+    {
+      "id": "dumpster_dive_normal",
+      "name": "Dumpster Dive",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_dumpster_dive.png",
+      "new": false,
+      "familyId": "dumpster_dive"
+    },
+    {
+      "id": "dumpster_dive_gold",
+      "name": "Dumpster Dive",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_dumpster_dive_gold.png",
+      "new": false,
+      "familyId": "dumpster_dive"
+    },
+    {
+      "id": "dumpster_dive_cheat_master",
+      "name": "Dumpster Dive",
+      "variant": "Cheat Master",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_dumpster_dive_cheat_master.png",
+      "new": false,
+      "familyId": "dumpster_dive"
+    },
+    {
+      "id": "dumpster_dive_loot_hacker",
+      "name": "Dumpster Dive",
+      "variant": "Loot Hacker",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_dumpster_dive_loot_hacker.png",
+      "new": false,
+      "familyId": "dumpster_dive"
+    },
+    {
+      "id": "dumpster_dive_bounty_hunter",
+      "name": "Dumpster Dive",
+      "variant": "Bounty Hunter",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_dumpster_dive_bounty_hunter.png",
+      "new": false,
+      "familyId": "dumpster_dive"
+    },
+    {
+      "id": "dumpster_dive_trick_or_treat",
+      "name": "Dumpster Dive",
+      "variant": "Trick or Treat",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_dumpster_dive_trick_or_treat.png",
+      "new": false,
+      "familyId": "dumpster_dive"
+    },
+    {
+      "id": "honey_normal",
+      "name": "Honey",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_honey.png",
+      "new": false,
+      "familyId": "honey"
+    },
+    {
+      "id": "honey_gold",
+      "name": "Honey",
+      "variant": "Gold",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_honey_gold.png",
+      "new": false,
+      "familyId": "honey"
+    },
+    {
+      "id": "honey_cheat_master",
+      "name": "Honey",
+      "variant": "Cheat Master",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_honey_cheat_master.png",
+      "new": false,
+      "familyId": "honey"
+    },
+    {
+      "id": "honey_loot_hacker",
+      "name": "Honey",
+      "variant": "Loot Hacker",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_honey_loot_hacker.png",
+      "new": false,
+      "familyId": "honey"
+    },
+    {
+      "id": "honey_bounty_hunter",
+      "name": "Honey",
+      "variant": "Bounty Hunter",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_honey_bounty_hunter.png",
+      "new": false,
+      "familyId": "honey"
+    },
+    {
+      "id": "honey_trick_or_treat",
+      "name": "Honey",
+      "variant": "Trick or Treat",
+      "rarity": "Epic",
+      "season": "override",
+      "image": "images/sprite_honey_trick_or_treat.png",
+      "new": false,
+      "familyId": "honey"
+    },
+    {
+      "id": "one_wish_willow_normal",
+      "name": "One Wish Willow",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_one_wish_willow.png",
+      "new": false,
+      "familyId": "one_wish_willow"
+    },
+    {
+      "id": "one_wish_willow_gold",
+      "name": "One Wish Willow",
+      "variant": "Gold",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_one_wish_willow_gold.png",
+      "new": false,
+      "familyId": "one_wish_willow"
+    },
+    {
+      "id": "one_wish_willow_cheat_master",
+      "name": "One Wish Willow",
+      "variant": "Cheat Master",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_one_wish_willow_cheat_master.png",
+      "new": false,
+      "familyId": "one_wish_willow"
+    },
+    {
+      "id": "one_wish_willow_loot_hacker",
+      "name": "One Wish Willow",
+      "variant": "Loot Hacker",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_one_wish_willow_loot_hacker.png",
+      "new": false,
+      "familyId": "one_wish_willow"
+    },
+    {
+      "id": "one_wish_willow_bounty_hunter",
+      "name": "One Wish Willow",
+      "variant": "Bounty Hunter",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_one_wish_willow_bounty_hunter.png",
+      "new": false,
+      "familyId": "one_wish_willow"
+    },
+    {
+      "id": "one_wish_willow_trick_or_treat",
+      "name": "One Wish Willow",
+      "variant": "Trick or Treat",
+      "rarity": "Mythic",
+      "season": "override",
+      "image": "images/sprite_one_wish_willow_trick_or_treat.png",
+      "new": false,
+      "familyId": "one_wish_willow"
+    },
+    {
+      "id": "fin_normal",
+      "name": "Fin",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_fin.png",
+      "new": false,
+      "familyId": "fin"
+    },
+    {
+      "id": "fin_infinite",
+      "name": "Fin",
+      "variant": "Infinite",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_fin_infinite.png",
+      "new": false,
+      "familyId": "fin"
+    },
+    {
+      "id": "nox_normal",
+      "name": "Nox",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_nox.png",
+      "new": false,
+      "familyId": "nox"
+    },
+    {
+      "id": "nox_infinite",
+      "name": "Nox",
+      "variant": "Infinite",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_nox_infinite.png",
+      "new": false,
+      "familyId": "nox"
+    },
+    {
+      "id": "nox_out_of_time",
+      "name": "Nox",
+      "variant": "Out of Time",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_nox_out_of_time.png",
+      "new": false,
+      "familyId": "nox"
+    },
+    {
+      "id": "stitchup_normal",
+      "name": "Stitchup",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_stitchup.png",
+      "new": false,
+      "familyId": "stitchup"
+    },
+    {
+      "id": "stitchup_infinite",
+      "name": "Stitchup",
+      "variant": "Infinite",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_stitchup_infinite.png",
+      "new": false,
+      "familyId": "stitchup"
+    },
+    {
+      "id": "fixem_normal",
+      "name": "Fixem",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_fixem.png",
+      "new": false,
+      "familyId": "fixem"
+    },
+    {
+      "id": "fixem_infinite",
+      "name": "Fixem",
+      "variant": "Infinite",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_fixem_infinite.png",
+      "new": false,
+      "familyId": "fixem"
+    },
+    {
+      "id": "dirk_normal",
+      "name": "Dirk",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_dirk.png",
+      "new": false,
+      "familyId": "dirk"
+    },
+    {
+      "id": "dirk_infinite",
+      "name": "Dirk",
+      "variant": "Infinite",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_dirk_infinite.png",
+      "new": false,
+      "familyId": "dirk"
+    },
+    {
+      "id": "maddival_normal",
+      "name": "Maddival",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_maddival.png",
+      "new": false,
+      "familyId": "maddival"
+    },
+    {
+      "id": "maddival_infinite",
+      "name": "Maddival",
+      "variant": "Infinite",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_maddival_infinite.png",
+      "new": false,
+      "familyId": "maddival"
+    },
+    {
+      "id": "specks_normal",
+      "name": "Specks",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_specks.png",
+      "new": false,
+      "familyId": "specks"
+    },
+    {
+      "id": "specks_infinite",
+      "name": "Specks",
+      "variant": "Infinite",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_specks_infinite.png",
+      "new": false,
+      "familyId": "specks"
+    },
+    {
+      "id": "burdie_normal",
+      "name": "Burdie",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_burdie.png",
+      "new": false,
+      "familyId": "burdie"
+    },
+    {
+      "id": "burdie_infinite",
+      "name": "Burdie",
+      "variant": "Infinite",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_burdie_infinite.png",
+      "new": false,
+      "familyId": "burdie"
+    },
+    {
+      "id": "durrry_normal",
+      "name": "Durrry",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_durrry.png",
+      "new": false,
+      "familyId": "durrry"
+    },
+    {
+      "id": "durrry_infinite",
+      "name": "Durrry",
+      "variant": "Infinite",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_durrry_infinite.png",
+      "new": false,
+      "familyId": "durrry"
+    },
+    {
+      "id": "cammo_normal",
+      "name": "Cammo",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_cammo.png",
+      "new": false,
+      "familyId": "cammo"
+    },
+    {
+      "id": "cammo_infinite",
+      "name": "Cammo",
+      "variant": "Infinite",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_cammo_infinite.png",
+      "new": false,
+      "familyId": "cammo"
+    },
+    {
+      "id": "nox_frozen",
+      "name": "Nox",
+      "variant": "Frozen",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_nox_frozen.png",
+      "new": true,
+      "familyId": "nox"
+    },
+    {
+      "id": "pepp_normal",
+      "name": "Pepp",
+      "variant": "Normal",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_pepp.png",
+      "new": true,
+      "familyId": "pepp"
+    },
+    {
+      "id": "pepp_infinite",
+      "name": "Pepp",
+      "variant": "Infinite",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_pepp_infinite.png",
+      "new": true,
+      "familyId": "pepp"
+    },
+    {
+      "id": "chiri_normal",
+      "name": "Chiri",
+      "variant": "Normal",
+      "rarity": "Epic",
+      "season": "infinite",
+      "image": "images/sprite_chiri.png",
+      "new": true,
+      "familyId": "chiri"
+    },
+    {
+      "id": "chiri_infinite",
+      "name": "Chiri",
+      "variant": "Infinite",
+      "rarity": "Epic",
+      "season": "infinite",
+      "image": "images/sprite_chiri_infinite.png",
+      "new": true,
+      "familyId": "chiri"
+    },
+    {
+      "id": "snowbud_normal",
+      "name": "Snowbud",
+      "variant": "Normal",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_snowbud.png",
+      "new": true,
+      "familyId": "snowbud"
+    },
+    {
+      "id": "snowbud_infinite",
+      "name": "Snowbud",
+      "variant": "Infinite",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_snowbud_infinite.png",
+      "new": true,
+      "familyId": "snowbud"
+    },
+    {
+      "id": "glitch_normal",
+      "name": "Glitch",
+      "variant": "Normal",
+      "rarity": "Mythic",
+      "season": "infinite",
+      "image": "images/sprite_glitch.png",
+      "new": true,
+      "familyId": "glitch"
+    },
+    {
+      "id": "glitch_infinite",
+      "name": "Glitch",
+      "variant": "Infinite",
+      "rarity": "Mythic",
+      "season": "infinite",
+      "image": "images/sprite_glitch_infinite.png",
+      "new": true,
+      "familyId": "glitch"
+    }
+  ],
+  "abilities": {
+    "fin": {
+      "title": "Dual Infinite gear",
+      "description": "At max level, carry two Infinite Rarity items while Infinite. Defeating other Infinites can boost Fin to max and award an Infinite-tier weapon.",
+      "category": "Equipment"
+    },
+    "nox": {
+      "title": "Fast recharge",
+      "description": "Reduces cooldown and recharge times.",
+      "category": "Utility"
+    },
+    "stitchup": {
+      "title": "Improved healing",
+      "description": "Healing consumables restore more Health or Shield.",
+      "category": "Healing"
+    },
+    "fixem": {
+      "title": "Vehicle durability",
+      "description": "Vehicles you ride have more Health and consume fuel more slowly.",
+      "category": "Vehicles"
+    },
+    "dirk": {
+      "title": "Crouch cloak",
+      "description": "Stay crouched for several seconds to become temporarily cloaked.",
+      "category": "Stealth"
+    },
+    "maddival": {
+      "title": "Shield break protection",
+      "description": "Creates a Shield Bubble Jr. when your Shield breaks.",
+      "category": "Defense"
+    },
+    "specks": {
+      "title": "Shared Sprite XP",
+      "description": "Other Sprites in your inventory gain a portion of Sprite XP you earn.",
+      "category": "Progression"
+    },
+    "burdie": {
+      "title": "Squad healing",
+      "description": "When you use a healing consumable, nearby teammates receive part of its healing.",
+      "category": "Healing"
+    },
+    "durrry": {
+      "title": "Food supplies",
+      "description": "Can find food when looting containers; food also heals you more.",
+      "category": "Supplies"
+    },
+    "cammo": {
+      "title": "Ammo replenishment",
+      "description": "Gain ammunition on level-up. At max level, eliminations also grant ammo.",
+      "category": "Supplies"
+    },
+    "air": {
+      "title": "Air mobility",
+      "description": "Increases sprint speed and jump height while sprinting, and prevents fall damage.",
+      "category": "Mobility"
+    },
+    "aura": {
+      "title": "Shock Rock charge",
+      "description": "Gain a Shock Rock charge after dealing enough damage to opponents.",
+      "category": "Combat"
+    },
+    "batman": {
+      "title": "Bat Cape launch",
+      "description": "Launches you upward and deploys the Bat Cape.",
+      "category": "Mobility"
+    },
+    "boss": {
+      "title": "More Health and Shield",
+      "description": "Raises maximum Health and Shield as the Sprite levels up.",
+      "category": "Defense"
+    },
+    "burnt_peanut": {
+      "title": "Bonus elimination loot",
+      "description": "Provides a chance of extra rewards when you eliminate opponents.",
+      "category": "Supplies"
+    },
+    "demon": {
+      "title": "Siphon",
+      "description": "Restores Health or Shield when you eliminate an opponent.",
+      "category": "Healing"
+    },
+    "dream": {
+      "title": "Level-up loot",
+      "description": "Grants random items as it levels; reaching max level produces high-rarity loot and extracts it.",
+      "category": "Supplies"
+    },
+    "duck": {
+      "title": "Emote shielding",
+      "description": "Replenishes Shield while emoting or jamming.",
+      "category": "Defense"
+    },
+    "earth": {
+      "title": "Better chest loot",
+      "description": "Increases the chance of extra rare items when opening chests.",
+      "category": "Supplies"
+    },
+    "fire": {
+      "title": "Fire burst",
+      "description": "Triggers a burst of fire after dealing enough damage to enemies.",
+      "category": "Combat"
+    },
+    "fishy": {
+      "title": "Fast swimming",
+      "description": "Increases swimming speed and grants a short speed boost when damaged.",
+      "category": "Mobility"
+    },
+    "ghost": {
+      "title": "Reload cloak",
+      "description": "Become temporarily cloaked after reloading a weapon.",
+      "category": "Stealth"
+    },
+    "grim": {
+      "title": "Scan attackers",
+      "description": "Scans enemies who attack you for a short duration.",
+      "category": "Recon"
+    },
+    "ironmouse": {
+      "title": "Emergency regeneration",
+      "description": "Regenerates Health when low, with temporary cloak and low gravity during regeneration.",
+      "category": "Healing"
+    },
+    "john_wick": {
+      "title": "Elimination scan",
+      "description": "Scanning knocked or eliminated opponents reveals nearby enemies.",
+      "category": "Recon"
+    },
+    "king": {
+      "title": "Stronger pickaxe",
+      "description": "Increases pickaxe damage against other players.",
+      "category": "Combat"
+    },
+    "llama": {
+      "title": "Ammo-box rarity upgrade",
+      "description": "Increases the chance of getting a free rarity upgrade from an ammo box.",
+      "category": "Supplies"
+    },
+    "peely": {
+      "title": "Rare Sprite ping",
+      "description": "Detects nearby rare Sprites or players carrying them, but also reveals your location.",
+      "category": "Recon"
+    },
+    "pollo": {
+      "title": "Squad shielding",
+      "description": "Replenishes Shield for you and squadmates shortly after eliminating an enemy.",
+      "category": "Healing"
+    },
+    "punk": {
+      "title": "Unlimited ammo",
+      "description": "At maximum level, grants unlimited ammunition.",
+      "category": "Supplies"
+    },
+    "seven": {
+      "title": "Enemy foot trails",
+      "description": "Reveals enemy foot trails to your squad.",
+      "category": "Recon"
+    },
+    "striker": {
+      "title": "Traversal Overdrive",
+      "description": "Provides an Overdrive boost after mantling, hurdling or wall scrambling.",
+      "category": "Mobility"
+    },
+    "vini_jr": {
+      "title": "Powered sliding",
+      "description": "Sliding after sprinting increases damage to structures and grants Overdrive.",
+      "category": "Mobility"
+    },
+    "water": {
+      "title": "Water shielding",
+      "description": "Replenishes Shield for you and nearby squadmates while in water.",
+      "category": "Healing"
+    },
+    "zero_point": {
+      "title": "Healing Shield Bubble",
+      "description": "Spawns a Shield Bubble Jr. when you use a healing item on yourself.",
+      "category": "Defense"
+    },
+    "halfpeeled": {
+      "title": "Elimination markers",
+      "description": "Marks eliminations on the map.",
+      "category": "Recon"
+    },
+    "re_pete": {
+      "title": "Faster reloads",
+      "description": "Increases reload speed, with a chance to refund ammunition when reloading.",
+      "category": "Combat"
+    },
+    "barry_ofish": {
+      "title": "Water sprint stamina",
+      "description": "Reduces tactical sprint stamina drain while in water.",
+      "category": "Mobility"
+    },
+    "wayfinder": {
+      "title": "Treasure finding",
+      "description": "Reveals nearby Sprites and increases rewards from Buried Chests.",
+      "category": "Recon"
+    },
+    "chester": {
+      "title": "Extra chest loot",
+      "description": "Gives a chance at additional Treasure Chest loot and protects against fall damage.",
+      "category": "Supplies"
+    },
+    "kelper": {
+      "title": "Water regeneration",
+      "description": "Restores Health over time while in water.",
+      "category": "Healing"
+    },
+    "exmarks": {
+      "title": "Treasure map finder",
+      "description": "Reveals Treasure Maps and Wanted Posters.",
+      "category": "Recon"
+    },
+    "lil_squibbly": {
+      "title": "Fishing hole loot",
+      "description": "Jump into a fishing hole to fish it and obtain bonus loot.",
+      "category": "Supplies"
+    },
+    "lil_flacko": {
+      "title": "Landing shockwave",
+      "description": "Creates a small shockwave on landing that knocks back enemies.",
+      "category": "Combat"
+    },
+    "lil_uzi_vert_jr": {
+      "title": "Chug Splash shielding",
+      "description": "Triggers a Chug Splash effect when restoring your Shield.",
+      "category": "Healing"
+    },
+    "plundarrgh": {
+      "title": "Chest movement boost",
+      "description": "Opening a Chest increases pickaxe and movement speed.",
+      "category": "Mobility"
+    },
+    "sweet_dreams": {
+      "title": "Level-up treasure",
+      "description": "Grants a random item each level and Mythic loot at maximum level.",
+      "category": "Supplies"
+    },
+    "transponder_snail": {
+      "title": "Extra resources",
+      "description": "Gain additional resources on pickup; teammates using the same Sprite can benefit too.",
+      "category": "Supplies"
+    },
+    "mini_miku": {
+      "title": "Friendship Bubble",
+      "description": "Creates a Friendship Bubble when emoting with other players.",
+      "category": "Defense"
+    },
+    "squiplash": {
+      "title": "Healing smoke",
+      "description": "Deploys a Healing Smoke Bomb when your Health becomes low.",
+      "category": "Healing"
+    },
+    "zee": {
+      "title": "Zero Point dashes",
+      "description": "Grants regenerating Zero Point dash charges.",
+      "category": "Mobility"
+    },
+    "sir_oscar_the_second": {
+      "title": "Reinforced pickaxe",
+      "description": "Increases pickaxe damage against structures and opponents. When your Shield breaks, grants a temporary movement-speed boost. Both bonuses grow as the Sprite levels up.",
+      "category": "Combat"
+    },
+    "mega_man": {
+      "title": "Extended sliding",
+      "description": "Reduces friction while sliding, letting you slide farther. The sliding benefit increases as the Sprite levels up.",
+      "category": "Mobility"
+    },
+    "onigiri": {
+      "title": "Consumable Overdrive",
+      "description": "After you eat or drink a consumable, gain a temporary Overdrive boost to mobility, including speed and movement control. Its duration increases with Sprite level.",
+      "category": "Mobility"
+    },
+    "overshield": {
+      "title": "Extra Overshield",
+      "description": "Grants additional Overshield beyond your normal protection. The amount increases as the Sprite levels up.",
+      "category": "Defense"
+    },
+    "blinky": {
+      "title": "Reactive cloak",
+      "description": "Taking damage briefly cloaks you, helping you escape or reposition. Cloak duration improves with Sprite level, with a cooldown between activations.",
+      "category": "Stealth"
+    },
+    "crash_bandicoot": {
+      "title": "Midair whirlwind",
+      "description": "Activating the ability while airborne launches a spin that damages and knocks back nearby opponents, with low gravity during the attack.",
+      "category": "Combat"
+    },
+    "morgana": {
+      "title": "Enhanced healing items",
+      "description": "Increases the Health and Shield restored by healing consumables. The healing bonus becomes stronger as the Sprite levels up.",
+      "category": "Healing"
+    },
+    "birthday": {
+      "title": "Birthday cake drops",
+      "description": "Opening chests has a chance to produce cake slices that restore Health and Shield. At higher levels, eliminations may also spawn cake.",
+      "category": "Supplies"
+    },
+    "spooky_dash": {
+      "title": "Phasing air dash",
+      "description": "Dash while airborne to travel forward and pass through some obstacles and builds. Charges replenish over time.",
+      "category": "Mobility"
+    },
+    "vampire": {
+      "title": "Damage siphon",
+      "description": "Restores Health when you damage opponents. The portion of damage converted into healing increases with Sprite level.",
+      "category": "Healing"
+    },
+    "the_deer": {
+      "title": "Melee damage boost",
+      "description": "Increases damage dealt by pickaxes and other melee attacks, including damage to structures. The bonus grows with Sprite level.",
+      "category": "Combat"
+    },
+    "dumpster_dive": {
+      "title": "Food scavenging",
+      "description": "Food restores additional Health. Leaving hiding props can reveal food, and opening containers may also provide food items.",
+      "category": "Supplies"
+    },
+    "honey": {
+      "title": "Bee swarm on ranged hits",
+      "description": "Ranged weapon hits have a chance to spawn a damaging bee swarm where the shot lands. The effect improves with Sprite level.",
+      "category": "Combat"
+    },
+    "one_wish_willow": {
+      "title": "Sprite extraction on elimination",
+      "description": "Eliminating another player can extract their equipped Sprite. When you are damaged, Willow pushes nearby things away; removing Willow can reveal your position.",
+      "category": "Utility"
+    },
+    "klombo": {
+      "title": "Consumable-powered loot",
+      "description": "Grants random items on leveling up. Levels up by using Health or Shield consumables.",
+      "category": "Supplies"
+    },
+    "crown": {
+      "title": "Bonus Crown Wins",
+      "description": "Grants extra Crown Wins after a Victory Royale.",
+      "category": "Progression"
+    },
+    "jackrabbit": {
+      "title": "Double jump",
+      "description": "Allows a second jump while airborne.",
+      "category": "Mobility"
+    },
+    "sonic": {
+      "title": "Sprint boost",
+      "description": "Increases sprinting speed.",
+      "category": "Mobility"
+    },
+    "tails": {
+      "title": "Hover",
+      "description": "Allows hovering in the air.",
+      "category": "Mobility"
+    },
+    "shadow": {
+      "title": "Passive reload",
+      "description": "Reloads weapons over time, even weapons you are not holding.",
+      "category": "Combat"
+    },
+    "killswitch": {
+      "title": "Hangtime accuracy",
+      "description": "Grants Hangtime with improved accuracy.",
+      "category": "Combat"
+    },
+    "storm_scout": {
+      "title": "Storm Overdrive",
+      "description": "Triggers Overdrive after enough Storm damage; at max level can reveal upcoming Storm circles.",
+      "category": "Recon"
+    },
+    "8_bit": {
+      "title": "8-Bit Shotgun",
+      "description": "Places an 8-Bit Shotgun in your first chest and awards a score multiplier for it.",
+      "category": "Combat"
+    },
+    "adventure": {
+      "title": "Item upgrades",
+      "description": "Upgrades a random inventory item whenever the Sprite levels up.",
+      "category": "Supplies"
+    },
+    "bush": {
+      "title": "Automatic bush",
+      "description": "Provides a bush after a delay; at max level also grants one after an elimination.",
+      "category": "Defense"
+    },
+    "jonesy": {
+      "title": "After-hit recovery",
+      "description": "Restores some Health or Shield shortly after taking damage.",
+      "category": "Healing"
+    },
+    "x_ray": {
+      "title": "See through walls",
+      "description": "Briefly reveals players through walls and other objects.",
+      "category": "Recon"
+    },
+    "pond": {
+      "title": "Swimming speed",
+      "description": "Increases swim speed as the Sprite levels up.",
+      "category": "Mobility"
+    },
+    "pepp": {
+      "title": "Spicy Sprint",
+      "description": "When you sprint, gain Spicy for a few seconds. Decreased cooldown with each Level Up!",
+      "category": "Mobility"
+    },
+    "chiri": {
+      "title": "Faster Revives",
+      "description": "You get revived and revive your allies faster. Revive speed increases with each Level Up!",
+      "category": "Healing"
+    },
+    "snowbud": {
+      "title": "Icy Slide",
+      "description": "Enhances sliding with ice, increasing slide speed with each level-up.",
+      "category": "Mobility"
+    },
+    "glitch": {
+      "title": "Item Upgrade",
+      "description": "Upgrades a random item in the player's inventory with each level-up.",
+      "category": "Equipment"
+    }
+  },
+  "qrOrder": [
+    "halfpeeled_normal",
+    "halfpeeled_fortune",
+    "halfpeeled_cursed",
+    "re_pete_normal",
+    "re_pete_fortune",
+    "re_pete_cursed",
+    "barry_ofish_normal",
+    "barry_ofish_fortune",
+    "barry_ofish_cursed",
+    "chester_normal",
+    "chester_fortune",
+    "chester_cursed",
+    "exmarks_normal",
+    "exmarks_fortune",
+    "exmarks_cursed",
+    "wayfinder_normal",
+    "wayfinder_fortune",
+    "wayfinder_cursed",
+    "kelper_normal",
+    "kelper_fortune",
+    "sweet_dreams_normal",
+    "lil_squibbly_normal",
+    "lil_squibbly_fortune",
+    "lil_squibbly_cursed",
+    "lil_flacko_normal",
+    "lil_flacko_fortune",
+    "lil_flacko_cursed",
+    "lil_uzi_vert_jr_normal",
+    "lil_uzi_vert_jr_fortune",
+    "lil_uzi_vert_jr_cursed",
+    "plundarrgh_normal",
+    "plundarrgh_fortune",
+    "plundarrgh_cursed",
+    "transponder_snail_normal",
+    "mini_miku_normal",
+    "mini_miku_fortune",
+    "mini_miku_cursed",
+    "mini_miku_gold",
+    "squiplash_normal",
+    "squiplash_fortune",
+    "squiplash_cursed",
+    "squiplash_gold",
+    "zee_normal",
+    "kelper_cursed",
+    "halfpeeled_gold",
+    "re_pete_gold",
+    "barry_ofish_gold",
+    "wayfinder_gold",
+    "chester_gold",
+    "kelper_gold",
+    "exmarks_gold",
+    "lil_squibbly_gold",
+    "lil_flacko_gold",
+    "lil_uzi_vert_jr_gold",
+    "plundarrgh_gold",
+    "sir_oscar_the_second_normal",
+    "sir_oscar_the_second_fortune",
+    "sir_oscar_the_second_cursed",
+    "sir_oscar_the_second_gold",
+    "air_normal",
+    "air_gold",
+    "air_gummy",
+    "air_galaxy",
+    "air_holofoil",
+    "aura_normal",
+    "aura_gold",
+    "aura_gummy",
+    "aura_galaxy",
+    "aura_gem",
+    "batman_normal",
+    "batman_gold",
+    "batman_gummy",
+    "batman_galaxy",
+    "batman_holofoil",
+    "batman_cube",
+    "boss_normal",
+    "boss_gold",
+    "boss_gummy",
+    "boss_galaxy",
+    "boss_cube",
+    "burnt_peanut_normal",
+    "demon_normal",
+    "demon_gold",
+    "demon_gummy",
+    "demon_galaxy",
+    "demon_gem",
+    "dream_normal",
+    "dream_gold",
+    "dream_gummy",
+    "dream_galaxy",
+    "dream_cube",
+    "duck_normal",
+    "duck_gold",
+    "duck_gummy",
+    "duck_galaxy",
+    "duck_gem",
+    "earth_normal",
+    "earth_gold",
+    "earth_gummy",
+    "earth_galaxy",
+    "earth_gem",
+    "earth_quack",
+    "earth_cube",
+    "fire_normal",
+    "fire_gold",
+    "fire_gummy",
+    "fire_galaxy",
+    "fire_holofoil",
+    "fire_quack",
+    "fire_cube",
+    "fishy_normal",
+    "fishy_gold",
+    "fishy_gummy",
+    "fishy_galaxy",
+    "fishy_cube",
+    "ghost_normal",
+    "ghost_gold",
+    "ghost_gummy",
+    "ghost_galaxy",
+    "ghost_holofoil",
+    "grim_normal",
+    "grim_gold",
+    "grim_gummy",
+    "grim_galaxy",
+    "grim_holofoil",
+    "grim_gem",
+    "grim_cube",
+    "ironmouse_normal",
+    "john_wick_normal",
+    "king_normal",
+    "king_gold",
+    "king_gummy",
+    "king_galaxy",
+    "king_holofoil",
+    "llama_normal",
+    "llama_gold",
+    "llama_gummy",
+    "llama_galaxy",
+    "llama_gem",
+    "peely_normal",
+    "peely_gold",
+    "peely_gummy",
+    "peely_galaxy",
+    "peely_holofoil",
+    "pollo_normal",
+    "punk_normal",
+    "punk_gold",
+    "punk_gummy",
+    "punk_galaxy",
+    "punk_cube",
+    "seven_normal",
+    "seven_gold",
+    "seven_gummy",
+    "seven_galaxy",
+    "seven_holofoil",
+    "striker_normal",
+    "striker_gold",
+    "striker_gummy",
+    "striker_galaxy",
+    "striker_holofoil",
+    "vini_jr_normal",
+    "water_normal",
+    "water_gold",
+    "water_gummy",
+    "water_galaxy",
+    "water_holofoil",
+    "water_gem",
+    "water_quack",
+    "zero_point_normal",
+    "zero_point_gold",
+    "zero_point_gummy",
+    "zero_point_galaxy",
+    "zero_point_holofoil",
+    "zero_point_gem",
+    "zero_point_quack",
+    "zero_point_cube",
+    "bush_normal",
+    "bush_gold",
+    "bush_cheat_master",
+    "bush_loot_hacker",
+    "bush_bounty_hunter",
+    "bush_trick_or_treat",
+    "bush_quack",
+    "adventure_normal",
+    "adventure_gold",
+    "adventure_cheat_master",
+    "adventure_loot_hacker",
+    "adventure_bounty_hunter",
+    "adventure_trick_or_treat",
+    "adventure_quack",
+    "jonesy_normal",
+    "jonesy_gold",
+    "jonesy_cheat_master",
+    "jonesy_loot_hacker",
+    "jonesy_bounty_hunter",
+    "jonesy_trick_or_treat",
+    "jonesy_quack",
+    "8_bit_normal",
+    "8_bit_gold",
+    "8_bit_cheat_master",
+    "8_bit_loot_hacker",
+    "8_bit_bounty_hunter",
+    "8_bit_trick_or_treat",
+    "shadow_normal",
+    "shadow_gold",
+    "shadow_cheat_master",
+    "shadow_loot_hacker",
+    "shadow_bounty_hunter",
+    "shadow_trick_or_treat",
+    "tails_normal",
+    "tails_gold",
+    "tails_cheat_master",
+    "tails_loot_hacker",
+    "tails_bounty_hunter",
+    "tails_trick_or_treat",
+    "killswitch_normal",
+    "killswitch_gold",
+    "killswitch_cheat_master",
+    "killswitch_loot_hacker",
+    "killswitch_bounty_hunter",
+    "killswitch_trick_or_treat",
+    "sonic_normal",
+    "sonic_gold",
+    "sonic_cheat_master",
+    "sonic_loot_hacker",
+    "sonic_bounty_hunter",
+    "sonic_trick_or_treat",
+    "jackrabbit_normal",
+    "jackrabbit_gold",
+    "jackrabbit_cheat_master",
+    "jackrabbit_loot_hacker",
+    "jackrabbit_bounty_hunter",
+    "jackrabbit_trick_or_treat",
+    "klombo_normal",
+    "klombo_gold",
+    "klombo_cheat_master",
+    "klombo_loot_hacker",
+    "klombo_bounty_hunter",
+    "klombo_trick_or_treat",
+    "klombo_quack",
+    "crown_normal",
+    "crown_gold",
+    "crown_cheat_master",
+    "crown_loot_hacker",
+    "crown_bounty_hunter",
+    "crown_trick_or_treat",
+    "storm_scout_normal",
+    "storm_scout_gold",
+    "storm_scout_cheat_master",
+    "storm_scout_loot_hacker",
+    "storm_scout_bounty_hunter",
+    "storm_scout_trick_or_treat",
+    "x_ray_normal",
+    "x_ray_gold",
+    "x_ray_cheat_master",
+    "x_ray_loot_hacker",
+    "x_ray_bounty_hunter",
+    "x_ray_trick_or_treat",
+    "onigiri_normal",
+    "onigiri_gold",
+    "onigiri_cheat_master",
+    "onigiri_loot_hacker",
+    "onigiri_bounty_hunter",
+    "onigiri_trick_or_treat",
+    "overshield_normal",
+    "overshield_gold",
+    "overshield_cheat_master",
+    "overshield_loot_hacker",
+    "overshield_bounty_hunter",
+    "overshield_trick_or_treat",
+    "mega_man_normal",
+    "blinky_normal",
+    "blinky_gold",
+    "blinky_cheat_master",
+    "blinky_loot_hacker",
+    "blinky_bounty_hunter",
+    "blinky_trick_or_treat",
+    "crash_bandicoot_normal",
+    "crash_bandicoot_gold",
+    "crash_bandicoot_cheat_master",
+    "crash_bandicoot_loot_hacker",
+    "crash_bandicoot_bounty_hunter",
+    "crash_bandicoot_trick_or_treat",
+    "pond_normal",
+    "pond_gold",
+    "pond_cheat_master",
+    "pond_loot_hacker",
+    "pond_bounty_hunter",
+    "pond_trick_or_treat",
+    "morgana_normal",
+    "morgana_gold",
+    "morgana_cheat_master",
+    "morgana_loot_hacker",
+    "morgana_bounty_hunter",
+    "morgana_trick_or_treat",
+    "birthday_normal",
+    "birthday_gold",
+    "birthday_cheat_master",
+    "birthday_loot_hacker",
+    "birthday_bounty_hunter",
+    "birthday_trick_or_treat",
+    "spooky_dash_normal",
+    "spooky_dash_gold",
+    "spooky_dash_cheat_master",
+    "spooky_dash_loot_hacker",
+    "spooky_dash_bounty_hunter",
+    "spooky_dash_trick_or_treat",
+    "spooky_dash_quack",
+    "vampire_normal",
+    "vampire_gold",
+    "vampire_cheat_master",
+    "vampire_loot_hacker",
+    "vampire_bounty_hunter",
+    "vampire_trick_or_treat",
+    "the_deer_normal",
+    "the_deer_gold",
+    "the_deer_cheat_master",
+    "the_deer_loot_hacker",
+    "the_deer_bounty_hunter",
+    "the_deer_trick_or_treat",
+    "dumpster_dive_normal",
+    "dumpster_dive_gold",
+    "dumpster_dive_cheat_master",
+    "dumpster_dive_loot_hacker",
+    "dumpster_dive_bounty_hunter",
+    "dumpster_dive_trick_or_treat",
+    "honey_normal",
+    "honey_gold",
+    "honey_cheat_master",
+    "honey_loot_hacker",
+    "honey_bounty_hunter",
+    "honey_trick_or_treat",
+    "one_wish_willow_normal",
+    "one_wish_willow_gold",
+    "one_wish_willow_cheat_master",
+    "one_wish_willow_loot_hacker",
+    "one_wish_willow_bounty_hunter",
+    "one_wish_willow_trick_or_treat",
+    "fin_normal",
+    "fin_infinite",
+    "nox_normal",
+    "nox_infinite",
+    "nox_out_of_time",
+    "stitchup_normal",
+    "stitchup_infinite",
+    "fixem_normal",
+    "fixem_infinite",
+    "dirk_normal",
+    "dirk_infinite",
+    "maddival_normal",
+    "maddival_infinite",
+    "specks_normal",
+    "specks_infinite",
+    "burdie_normal",
+    "burdie_infinite",
+    "durrry_normal",
+    "durrry_infinite",
+    "cammo_normal",
+    "cammo_infinite",
+    "nox_frozen",
+    "pepp_normal",
+    "pepp_infinite",
+    "chiri_normal",
+    "chiri_infinite",
+    "snowbud_normal",
+    "snowbud_infinite",
+    "glitch_normal",
+    "glitch_infinite"
+  ]
+}
