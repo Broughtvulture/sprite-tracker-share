@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "seasons": [
     {
       "id": "infinite",
@@ -3699,6 +3699,136 @@
       "image": "images/sprite_glitch_infinite.png",
       "new": true,
       "familyId": "glitch"
+    },
+    {
+      "id": "specks_frozen",
+      "name": "Specks",
+      "variant": "Frozen",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_specks_frozen.png",
+      "new": true,
+      "familyId": "specks"
+    },
+    {
+      "id": "stitchup_frozen",
+      "name": "Stitchup",
+      "variant": "Frozen",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_stitchup_frozen.png",
+      "new": true,
+      "familyId": "stitchup"
+    },
+    {
+      "id": "fixem_frozen",
+      "name": "Fixem",
+      "variant": "Frozen",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_fixem_frozen.png",
+      "new": true,
+      "familyId": "fixem"
+    },
+    {
+      "id": "burdie_frozen",
+      "name": "Burdie",
+      "variant": "Frozen",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_burdie_frozen.png",
+      "new": true,
+      "familyId": "burdie"
+    },
+    {
+      "id": "maddival_frozen",
+      "name": "Maddival",
+      "variant": "Frozen",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_maddival_frozen.png",
+      "new": true,
+      "familyId": "maddival"
+    },
+    {
+      "id": "durrry_frozen",
+      "name": "Durrry",
+      "variant": "Frozen",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_durrry_frozen.png",
+      "new": true,
+      "familyId": "durrry"
+    },
+    {
+      "id": "cammo_frozen",
+      "name": "Cammo",
+      "variant": "Frozen",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_cammo_frozen.png",
+      "new": true,
+      "familyId": "cammo"
+    },
+    {
+      "id": "dirk_frozen",
+      "name": "Dirk",
+      "variant": "Frozen",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_dirk_frozen.png",
+      "new": true,
+      "familyId": "dirk"
+    },
+    {
+      "id": "fin_frozen",
+      "name": "Fin",
+      "variant": "Frozen",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_fin_frozen.png",
+      "new": true,
+      "familyId": "fin"
+    },
+    {
+      "id": "chiri_frozen",
+      "name": "Chiri",
+      "variant": "Frozen",
+      "rarity": "Epic",
+      "season": "infinite",
+      "image": "images/sprite_chiri_frozen.png",
+      "new": true,
+      "familyId": "chiri"
+    },
+    {
+      "id": "pepp_frozen",
+      "name": "Pepp",
+      "variant": "Frozen",
+      "rarity": "Rare",
+      "season": "infinite",
+      "image": "images/sprite_pepp_frozen.png",
+      "new": true,
+      "familyId": "pepp"
+    },
+    {
+      "id": "glitch_frozen",
+      "name": "Glitch",
+      "variant": "Frozen",
+      "rarity": "Mythic",
+      "season": "infinite",
+      "image": "images/sprite_glitch_frozen.png",
+      "new": true,
+      "familyId": "glitch"
+    },
+    {
+      "id": "snowbud_frozen",
+      "name": "Snowbud",
+      "variant": "Frozen",
+      "rarity": "Legendary",
+      "season": "infinite",
+      "image": "images/sprite_snowbud_frozen.png",
+      "new": true,
+      "familyId": "snowbud"
     }
   ],
   "abilities": {
@@ -4486,6 +4616,19 @@
     "snowbud_normal",
     "snowbud_infinite",
     "glitch_normal",
-    "glitch_infinite"
+    "glitch_infinite",
+    "specks_frozen",
+    "stitchup_frozen",
+    "fixem_frozen",
+    "burdie_frozen",
+    "maddival_frozen",
+    "durrry_frozen",
+    "cammo_frozen",
+    "dirk_frozen",
+    "fin_frozen",
+    "chiri_frozen",
+    "pepp_frozen",
+    "glitch_frozen",
+    "snowbud_frozen"
   ]
 }
